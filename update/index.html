@@ -142,7 +142,7 @@ function readWorkbook(buffer) {
   slots.sort((a,b)=>(a.date+a.time+a.with).localeCompare(b.date+b.time+b.with));
   files['data/availability.json']=slots;
   files['data/staff.json']=names.map(name=>({name,slug:slug(name)}));
-  const template = document.getElementById('staff-template').textContent;
+  const template = document.getElementById('staff-template').value;
   names.forEach(name=>{
     const page=template.replaceAll('__STAFF_NAME__',escapeHtml(name)).replaceAll('__STAFF_SLUG__',slug(name));
     files['staff/'+slug(name)+'/index.html']=page;
@@ -205,7 +205,7 @@ $('publish').addEventListener('click', async()=>{
 });
 })();
 </script>
-<script type="text/plain" id="staff-template">
+<textarea id="staff-template" hidden>
 <!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>__STAFF_NAME__'s Appointments</title><link rel="stylesheet" href="../../style.css"></head><body><main><header><a href="../../">← All treadmill pages</a><h1 id="heading">__STAFF_NAME__'s Appointments</h1><div id="summary" class="muted">Loading…</div></header><main id="appointments"></main></main><script>
 const slug=location.pathname.split('/').filter(Boolean).pop();
