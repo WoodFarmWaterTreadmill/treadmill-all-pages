@@ -124,12 +124,11 @@ function readWorkbook(buffer) {
       const owner=col.Owner>=0?clean(row[col.Owner]):'';
       const session=col['Session type']>=0?clean(row[col['Session type']]):'';
       const product=col.Product>=0?clean(row[col.Product]):'';
-      // Keep staff members in the directory even if their next appointment is not in the future.
-      if ([horse,owner,session,product].some(Boolean) && !staff.has(operator)) staff.set(operator,[]);
       if (day<today) continue;
       if (![horse,owner,session,product].some(Boolean)) {
         slots.push({date:dateISO(day),time:clock,with:operator}); continue;
       }
+      // Only create a staff diary for people with at least one future appointment.
       if (!staff.has(operator)) staff.set(operator,[]);
       staff.get(operator).push({date:dateISO(day),time:clock,horse,owner,product,sessionType:session});
       count++;
