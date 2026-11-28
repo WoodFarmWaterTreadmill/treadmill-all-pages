@@ -70,8 +70,10 @@ Add `--no-push` to generate files locally without committing or pushing:
 - Finds the header row containing Date / Operator / Time.
 - Reads future appointments with a date, employee and time.
 - Treats rows with a date, employee and time but no horse, owner, session type or product as intentionally open slots for client enquiries.
-- Generates one JSON diary per employee.
+- Generates one JSON diary per employee found in the workbook (including staff whose next appointment is not in the future).
+- Creates or refreshes each employee's HTML diary page automatically.
 - Generates the staff directory and client availability JSON.
+- Adds new staff links to `/staff/` automatically on the next upload.
 - Commits and pushes only the generated public-page data.
 - Never copies the source workbook into the repository.
 
