@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Staff appointments</title><link rel="stylesheet" href="../../style.css"></head><body><main><header><h1 id="heading">Appointments</h1><div id="summary" class="muted">Loading…</div></header><main id="appointments"></main></main><script>
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Staff appointments</title><link rel="stylesheet" href="../../style.css"></head><body><main><header><a href="../../">← All treadmill pages</a><h1 id="heading">Appointments</h1><div id="summary" class="muted">Loading…</div></header><main id="appointments"></main></main><script>
 const slug=location.pathname.split('/').filter(Boolean).pop();
 fetch('../../data/'+slug+'.json?'+Date.now()).then(r=>r.json()).then(data=>{
  document.title=data.therapist+"'s Appointments";document.getElementById('heading').textContent=data.therapist+"'s Appointments";
