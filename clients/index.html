@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wood Farm Hampshire — Treadmill Availability</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../">← All treadmill pages</a>
+      <h1>Wood Farm Hampshire</h1>
+      <h2>Treadmill Availability</h2>
+      <p>Available appointments. Choose a time and click Enquire Now to request your booking. Your appointment is not confirmed until we reply.</p>
+    </header>
+    <section id="slots">Loading availability…</section>
+  </main>
+  <script>
+  fetch('../data/availability.json?'+Date.now()).then(r=>r.json()).then(slots=>{
+    const root=document.getElementById('slots'); root.innerHTML='';
+    if(!slots.length){root.textContent='There are currently no released appointment slots. Please contact us.';return;}
+    slots.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+    slots.forEach(s=>{
+      const d=new Date(s.date+'T12:00:00');
+      const date=d.toLocaleDateString('en-GB',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'});
+      const div=document.createElement('div');div.className='slot';
+      const info=document.createElement('div');const strong=document.createElement('strong');strong.textContent=date;
+      const br=document.createElement('br');const time=document.createElement('span');time.className='time';time.textContent=s.time;
+      info.append(strong,br,time,document.createTextNode(' with '+s.with));
+      const a=document.createElement('a');a.className='btn';a.textContent='Enquire Now';
+      const subject=encodeURIComponent('Treadmill appointment enquiry - '+date+' '+s.time);
+      const body=encodeURIComponent('I would like to enquire about the treadmill appointment with '+s.with+' on '+date+' at '+s.time+'.');
+      a.href='mailto:treadmill@woodfarmhampshire.co.uk?subject='+subject+'&body='+body;
+      div.append(info,a);root.append(div);
+    });
+  }).catch(()=>document.getElementById('slots').textContent='Unable to load availability.');
+  </script>
+</body>
+</html>
