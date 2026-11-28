@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Update Wood Farm Treadmill Website</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.panel{background:#fff;border:1px solid #e1e6e1;border-radius:16px;padding:20px;margin:14px 0}
+label{display:block;font-weight:650;margin:14px 0 6px}
+input[type=file],input[type=password]{display:block;width:100%;padding:12px;border:1px solid #cbd4cc;border-radius:9px;background:#fff;font:inherit}
+button{border:0;border-radius:9px;background:#315c4c;color:white;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;margin-top:16px}
+button:disabled{opacity:.55;cursor:wait}
+.note{font-size:14px;color:#68736b;line-height:1.5}
+#status{white-space:pre-wrap;line-height:1.5;margin-top:14px}
+.warning{border-left:4px solid #b7791f;padding:10px 14px;background:#fff8e8;border-radius:5px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<a href="../">← All treadmill pages</a>
+<h1>Update the treadmill website</h1>
+<p>Choose your latest Excel master workbook and publish the new appointments and availability to GitHub.</p>
+</header>
+
+<section class="panel">
+<h2>1. Choose your Excel workbook</h2>
+<label for="workbook">Excel master workbook (.xlsx or .xlsm)</label>
+<input id="workbook" type="file" accept=".xlsx,.xlsm">
+<p class="note">The workbook is read in this browser on your Mac. The spreadsheet itself is not uploaded. Only the generated diary and availability data is sent to GitHub.</p>
+
+<h2>2. Enter your GitHub access token</h2>
+<label for="token">Fine-grained GitHub token</label>
+<input id="token" type="password" autocomplete="off" placeholder="github_pat_…" spellcheck="false">
+<p class="note">Create a fine-grained token for the <strong>WoodFarmWaterTreadmill/treadmill-all-pages</strong> repository only, with <strong>Contents: Read and write</strong> permission. Do not use a classic token with access to all your repositories. The token is used only for this update and is not saved by this page.</p>
+
+<div class="warning"><strong>Please note:</strong> staff appointment data includes horse and owner names and is published on the public website. Invoice numbers, revenue, payment status and the Excel workbook itself are not published.</div>
+<button id="publish">Update website</button>
+<div id="status" role="status" aria-live="polite"></div>
+</section>
+
+<section class="panel">
+<h2>First-time GitHub token setup</h2>
+<ol>
+<li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub fine-grained personal access tokens</a> and sign in.</li>
+<li>Give the token a name such as <em>Wood Farm diary updater</em> and set an expiry date.</li>
+<li>Under Repository access, choose <strong>Only select repositories</strong>, then select <strong>treadmill-all-pages</strong>.</li>
+<li>Under Repository permissions, set <strong>Contents</strong> to <strong>Read and write</strong>. Leave other permissions as No access.</li>
+<li>Generate the token, copy it, and paste it into the token box above. GitHub shows it only once.</li>
+</ol>
+<p class="note">Keep the token private. Anyone who has it can change files in the selected repository until it expires or you revoke it.</p>
+</section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script>
+(() => {
+const REPO = 'WoodFarmWaterTreadmill/treadmill-all-pages';
+const API = 'https://api.github.com/repos/' + REPO + '/contents/';
+const $ = id => document.getElementById(id);
+const status = message => { $('status').textContent = message; };
+const clean = value => value == null ? '' : String(value).trim();
+const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'staff';
+
+function dateValue(value) {
+  if (value instanceof Date && !isNaN(value)) {
+    return new Date(value.getFullYear(), value.getMonth(), value.getDate());
+  }
+  if (typeof value === 'number') {
+    const p = XLSX.SSF.parse_date_code(value);
+    if (!p) throw new Error('Unrecognised Excel date: ' + value);
+    return new Date(p.y, p.m - 1, p.d);
+  }
+  const raw = clean(value);
+  let m = raw.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if (m) return new Date(+m[3], +m[2]-1, +m[1]);
+  m = raw.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+  if (m) return new Date(+m[1], +m[2]-1, +m[3]);
+  m = raw.match(/^(\d{1,2})-(\d{1,2})-(\d{4})$/);
+  if (m) return new Date(+m[3], +m[2]-1, +m[1]);
+  throw new Error('Unrecognised date: ' + raw);
+}
+function dateISO(d) {
+  return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+}
+function timeValue(value) {
+  if (value instanceof Date && !isNaN(value)) return String(value.getHours()).padStart(2,'0') + ':' + String(value.getMinutes()).padStart(2,'0');
+  if (typeof value === 'number') {
+    const mins = Math.round((value % 1) * 1440);
+    return String(Math.floor(mins/60)).padStart(2,'0') + ':' + String(mins%60).padStart(2,'0');
+  }
+  const raw = clean(value);
+  let m = raw.match(/^(\d{1,2}):(\d{2})(?::\d{2})?$/);
+  if (m) return String(+m[1]).padStart(2,'0') + ':' + m[2];
+  m = raw.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+  if (m) { let h = +m[1] % 12; if (m[3].toUpperCase()==='PM') h += 12; return String(h).padStart(2,'0')+':'+m[2]; }
+  throw new Error('Unrecognised time: ' + raw);
+}
+function readWorkbook(buffer) {
+  const wb = XLSX.read(buffer, {type:'array', cellDates:true});
+  const ws = wb.Sheets['Master'] || wb.Sheets[wb.SheetNames[0]];
+  const rows = XLSX.utils.sheet_to_json(ws, {header:1, raw:true, defval:null});
+  let headerIndex = -1, headers = [];
+  for (let i=0;i<rows.length;i++) {
+    const vals = rows[i].map(clean);
+    if (vals.includes('Date') && vals.includes('Operator') && vals.includes('Time')) { headerIndex=i; headers=vals; break; }
+  }
+  if (headerIndex < 0) throw new Error('Could not find the header row containing Date, Operator and Time.');
+  const required = ['Date','Operator','Time','Horse','Owner','Session type','Product'];
+  const col = Object.fromEntries(required.map(k=>[k,headers.indexOf(k)]));
+  if (['Date','Operator','Time'].some(k=>col[k]<0)) throw new Error('The workbook is missing a required Date, Operator or Time column.');
+  const today = new Date(); today.setHours(0,0,0,0);
+  const staff = new Map(), slots = [];
+  let count = 0, warnings = [];
+  for (let i=headerIndex+1;i<rows.length;i++) {
+    const row=rows[i]; if (!row || !row.some(v=>v!==null && v!=='')) continue;
+    try {
+      const rawDate=row[col.Date], operator=clean(row[col.Operator]), rawTime=row[col.Time];
+      if (!rawDate || !operator || rawTime==null || clean(rawTime)==='') continue;
+      const day=dateValue(rawDate); if (day<today) continue;
+      const clock=timeValue(rawTime);
+      const horse=col.Horse>=0?clean(row[col.Horse]):'';
+      const owner=col.Owner>=0?clean(row[col.Owner]):'';
+      const session=col['Session type']>=0?clean(row[col['Session type']]):'';
+      const product=col.Product>=0?clean(row[col.Product]):'';
+      if (![horse,owner,session,product].some(Boolean)) {
+        slots.push({date:dateISO(day),time:clock,with:operator}); continue;
+      }
+      if (!staff.has(operator)) staff.set(operator,[]);
+      staff.get(operator).push({date:dateISO(day),time:clock,horse,owner,product,sessionType:session});
+      count++;
+    } catch(e) { warnings.push('Excel row '+(i+1)+': '+e.message); }
+  }
+  if (!staff.size) throw new Error('No future bookings with a date, employee and time were found. Nothing was changed.');
+  const names=[...staff.keys()].sort((a,b)=>a.localeCompare(b));
+  const files={};
+  names.forEach(name=>{
+    const appointments=staff.get(name).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+    files['data/'+slug(name)+'.json']={therapist:name,updated:dateISO(today),appointments};
+  });
+  slots.sort((a,b)=>(a.date+a.time+a.with).localeCompare(b.date+b.time+b.with));
+  files['data/availability.json']=slots;
+  files['data/staff.json']=names.map(name=>({name,slug:slug(name)}));
+  const template = document.getElementById('staff-template').textContent;
+  names.forEach(name=>{
+    const page=template.replaceAll('__STAFF_NAME__',escapeHtml(name)).replaceAll('__STAFF_SLUG__',slug(name));
+    files['staff/'+slug(name)+'/index.html']=page;
+  });
+  return {files,count,slotCount:slots.length,staffCount:names.length,warnings};
+}
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function b64utf8(text) {
+  const bytes=new TextEncoder().encode(text); let binary='';
+  for(let i=0;i<bytes.length;i+=0x8000) binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));
+  return btoa(binary);
+}
+async function githubRequest(path, token, options={}) {
+  const response=await fetch(API+path,{
+    ...options,
+    headers:{
+      'Accept':'application/vnd.github+json',
+      'Authorization':'Bearer '+token,
+      'X-GitHub-Api-Version':'2022-11-28',
+      ...(options.headers||{})
+    }
+  });
+  const data=await response.json().catch(()=>({}));
+  if(!response.ok) throw new Error((data.message||response.statusText)+' (GitHub '+response.status+')');
+  return data;
+}
+async function publish(files, token) {
+  let done=0; const paths=Object.keys(files);
+  for(const path of paths) {
+    let sha;
+    try { const existing=await githubRequest(path+'?ref=main',token); sha=existing.sha; }
+    catch(e) { if(!String(e.message).includes('404')) throw e; }
+    const body={message:'Update treadmill diary data: '+path,content:b64utf8(JSON.stringify(files[path],null,2)+'\n'),branch:'main'};
+    if(sha) body.sha=sha;
+    await githubRequest(path,token,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    done++; status('Publishing '+done+' of '+paths.length+' files…');
+  }
+}
+$('publish').addEventListener('click', async()=>{
+  const file=$('workbook').files[0], token=$('token').value.trim();
+  if(!file){status('Please choose your Excel workbook first.');return;}
+  if(!token){status('Please enter your GitHub fine-grained token.');return;}
+  if(!/\.xlsx$|\.xlsm$/i.test(file.name)){status('Please select an .xlsx or .xlsm workbook.');return;}
+  $('publish').disabled=true;
+  try {
+    status('Reading your workbook locally…');
+    const buffer=await file.arrayBuffer();
+    const result=readWorkbook(buffer);
+    const preview='Found '+result.count+' future appointments across '+result.staffCount+' staff member(s), and '+result.slotCount+' client availability slots.\n\nThis will publish horse and owner names on the public website. Continue?';
+    if(!window.confirm(preview)) { status('Update cancelled. Nothing was sent to GitHub.'); return; }
+    await publish(result.files,token);
+    status('Finished. Published '+result.count+' appointments and '+result.slotCount+' availability slots.\n\nYour website will normally refresh within a few minutes. You can now close this page.');
+    $('token').value='';
+    if(result.warnings.length) status($('status').textContent+'\n\nSkipped rows with date/time issues:\n'+result.warnings.slice(0,20).join('\n'));
+  } catch(e) {
+    status('Update failed: '+e.message+'\n\nCheck your internet connection and make sure the GitHub token is for treadmill-all-pages with Contents read/write permission.');
+  } finally { $('publish').disabled=false; }
+});
+})();
+</script>
+<script type="text/plain" id="staff-template">
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>__STAFF_NAME__'s Appointments</title><link rel="stylesheet" href="../../style.css"></head><body><main><header><a href="../../">← All treadmill pages</a><h1 id="heading">__STAFF_NAME__'s Appointments</h1><div id="summary" class="muted">Loading…</div></header><main id="appointments"></main></main><script>
+const slug=location.pathname.split('/').filter(Boolean).pop();
+fetch('../../data/'+slug+'.json?'+Date.now()).then(r=>r.json()).then(data=>{
+ document.title=data.therapist+"'s Appointments";document.getElementById('heading').textContent=data.therapist+"'s Appointments";
+ const now=new Date();const upcoming=data.appointments.filter(a=>new Date(a.date+'T'+a.time+':00')>=now);
+ document.getElementById('summary').textContent=upcoming.length+' upcoming appointments';
+ const root=document.getElementById('appointments');if(!upcoming.length){root.textContent='No upcoming appointments.';return;}
+ const groups={};upcoming.forEach(a=>(groups[a.date]??=[]).push(a));
+ Object.entries(groups).sort().forEach(([date,items])=>{const section=document.createElement('section');const d=new Date(date+'T12:00:00');const title=document.createElement('div');title.className='day';title.textContent=d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});section.append(title);
+ items.forEach(a=>{const row=document.createElement('div');row.className='appointment';const add=(label,value,cls='')=>{const cell=document.createElement('div');if(cls)cell.className=cls;const l=document.createElement('div');l.className='label';l.textContent=label;const v=document.createElement('div');v.className='value';v.textContent=value||'—';cell.append(l,v);row.append(cell)};
+ const t=document.createElement('div');t.className='time';t.textContent=a.time;row.append(t);add('Horse',a.horse);add('Owner',a.owner);add('Product / Session',[a.product,a.sessionType].filter(Boolean).join(' · '),'session');section.append(row);});root.append(section);});
+}).catch(()=>{document.getElementById('summary').textContent='';document.getElementById('appointments').textContent='Unable to load appointments.'});
+</script></body></html>
+</script>
+</body>
+</html>
