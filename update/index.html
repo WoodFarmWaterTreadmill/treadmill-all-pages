@@ -118,12 +118,15 @@ function readWorkbook(buffer) {
     try {
       const rawDate=row[col.Date], operator=clean(row[col.Operator]), rawTime=row[col.Time];
       if (!rawDate || !operator || rawTime==null || clean(rawTime)==='') continue;
-      const day=dateValue(rawDate); if (day<today) continue;
+      const day=dateValue(rawDate);
       const clock=timeValue(rawTime);
       const horse=col.Horse>=0?clean(row[col.Horse]):'';
       const owner=col.Owner>=0?clean(row[col.Owner]):'';
       const session=col['Session type']>=0?clean(row[col['Session type']]):'';
       const product=col.Product>=0?clean(row[col.Product]):'';
+      // Keep staff members in the directory even if their next appointment is not in the future.
+      if ([horse,owner,session,product].some(Boolean) && !staff.has(operator)) staff.set(operator,[]);
+      if (day<today) continue;
       if (![horse,owner,session,product].some(Boolean)) {
         slots.push({date:dateISO(day),time:clock,with:operator}); continue;
       }
@@ -134,18 +137,26 @@ function readWorkbook(buffer) {
   }
   if (!staff.size) throw new Error('No future bookings with a date, employee and time were found. Nothing was changed.');
   const names=[...staff.keys()].sort((a,b)=>a.localeCompare(b));
+  const slugMap=new Map(), usedSlugs=new Set();
+  names.forEach(name=>{
+    const base=slug(name); let candidate=base, suffix=2;
+    while(usedSlugs.has(candidate)) candidate=base+'-'+suffix++;
+    usedSlugs.add(candidate); slugMap.set(name,candidate);
+  });
   const files={};
   names.forEach(name=>{
+    const staffSlug=slugMap.get(name);
     const appointments=staff.get(name).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
-    files['data/'+slug(name)+'.json']={therapist:name,updated:dateISO(today),appointments};
+    files['data/'+staffSlug+'.json']={therapist:name,updated:dateISO(today),appointments};
   });
   slots.sort((a,b)=>(a.date+a.time+a.with).localeCompare(b.date+b.time+b.with));
   files['data/availability.json']=slots;
-  files['data/staff.json']=names.map(name=>({name,slug:slug(name)}));
+  files['data/staff.json']=names.map(name=>({name,slug:slugMap.get(name)}));
   const template = document.getElementById('staff-template').value;
   names.forEach(name=>{
-    const page=template.replaceAll('__STAFF_NAME__',escapeHtml(name)).replaceAll('__STAFF_SLUG__',slug(name));
-    files['staff/'+slug(name)+'/index.html']=page;
+    const staffSlug=slugMap.get(name);
+    const page=template.replaceAll('__STAFF_NAME__',escapeHtml(name)).replaceAll('__STAFF_SLUG__',staffSlug);
+    files['staff/'+staffSlug+'/index.html']=page;
   });
   return {files,count,slotCount:slots.length,staffCount:names.length,warnings};
 }
@@ -177,7 +188,9 @@ async function publish(files, token) {
     let sha;
     try { const existing=await githubRequest(path+'?ref=main',token); sha=existing.sha; }
     catch(e) { if(!String(e.message).includes('404')) throw e; }
-    const body={message:'Update treadmill diary data: '+path,content:b64utf8(JSON.stringify(files[path],null,2)+'\n'),branch:'main'};
+    // HTML pages must be written as HTML, not JSON-encoded strings.
+    const content=path.endsWith('.html')?files[path]:JSON.stringify(files[path],null,2)+'\n';
+    const body={message:'Update treadmill diary data: '+path,content:b64utf8(content),branch:'main'};
     if(sha) body.sha=sha;
     await githubRequest(path,token,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
     done++; status('Publishing '+done+' of '+paths.length+' files…');
@@ -207,7 +220,7 @@ $('publish').addEventListener('click', async()=>{
 </script>
 <textarea id="staff-template" hidden>
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>__STAFF_NAME__'s Appointments</title><link rel="stylesheet" href="../../style.css"></head><body><main><header><a href="../../">← All treadmill pages</a><h1 id="heading">__STAFF_NAME__'s Appointments</h1><div id="summary" class="muted">Loading…</div></header><main id="appointments"></main></main><script>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>__STAFF_NAME__'s Appointments</title><link rel="stylesheet" href="../../style.css"></head><body><main><header><a href="../">← All staff diaries</a><h1 id="heading">__STAFF_NAME__'s Appointments</h1><div id="summary" class="muted">Loading…</div></header><main id="appointments"></main></main><script>
 const slug=location.pathname.split('/').filter(Boolean).pop();
 fetch('../../data/'+slug+'.json?'+Date.now()).then(r=>r.json()).then(data=>{
  document.title=data.therapist+"'s Appointments";document.getElementById('heading').textContent=data.therapist+"'s Appointments";
