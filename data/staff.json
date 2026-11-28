@@ -1,1 +1,14 @@
-[{"name":"Michael","slug":"michael"},{"name":"Muchael","slug":"muchael"},{"name":"Shelly","slug":"shelly"}]
+[
+  {
+    "name": "Michael",
+    "slug": "michael"
+  },
+  {
+    "name": "Muchael",
+    "slug": "muchael"
+  },
+  {
+    "name": "Shelly",
+    "slug": "shelly"
+  }
+]
