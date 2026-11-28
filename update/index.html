@@ -111,7 +111,7 @@ function readWorkbook(buffer) {
   const col = Object.fromEntries(required.map(k=>[k,headers.indexOf(k)]));
   if (['Date','Operator','Time'].some(k=>col[k]<0)) throw new Error('The workbook is missing a required Date, Operator or Time column.');
   const today = new Date(); today.setHours(0,0,0,0);
-  const staff = new Map(), slots = [];
+  const staff = new Map(), slots = [], booked = [];
   let count = 0, warnings = [];
   for (let i=headerIndex+1;i<rows.length;i++) {
     const row=rows[i]; if (!row || !row.some(v=>v!==null && v!=='')) continue;
@@ -128,6 +128,8 @@ function readWorkbook(buffer) {
       if (![horse,owner,session,product].some(Boolean)) {
         slots.push({date:dateISO(day),time:clock,with:operator}); continue;
       }
+      // The all-booked page includes only confirmed/booked rows with both horse and owner.
+      if (horse && owner) booked.push({date:dateISO(day),time:clock,operator,horse,owner,product});
       // Only create a staff diary for people with at least one future appointment.
       if (!staff.has(operator)) staff.set(operator,[]);
       staff.get(operator).push({date:dateISO(day),time:clock,horse,owner,product,sessionType:session});
@@ -150,6 +152,8 @@ function readWorkbook(buffer) {
   });
   slots.sort((a,b)=>(a.date+a.time+a.with).localeCompare(b.date+b.time+b.with));
   files['data/availability.json']=slots;
+  booked.sort((a,b)=>(a.date+a.time+a.operator).localeCompare(b.date+b.time+b.operator));
+  files['data/future-booked.json']={updated:dateISO(today),appointments:booked};
   files['data/staff.json']=names.map(name=>({name,slug:slugMap.get(name)}));
   const template = document.getElementById('staff-template').value;
   names.forEach(name=>{
