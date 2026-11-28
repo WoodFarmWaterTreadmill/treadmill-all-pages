@@ -4,7 +4,18 @@ A lightweight replacement for the three separate diary repositories. This reposi
 
 **The master Excel workbook stays on your desktop. It is not copied into this repository or uploaded to GitHub.**
 
-## One-time setup
+## No-install browser updater (Mac)
+
+Open the browser updater at:
+
+https://woodfarmwatertreadmill.github.io/treadmill-all-pages/update/
+
+Choose your Excel workbook, paste a fine-grained GitHub token restricted to this repository with Contents read/write permission, and select **Update website**. The workbook is read locally in your browser; only the generated public diary and availability files are sent to GitHub. The token is used for that update only and is not stored by the page.
+
+Create a fine-grained token at https://github.com/settings/personal-access-tokens/new. Select only this repository and grant Contents: Read and write. Keep the token private and set an expiry.
+
+## One-time setup (optional command-line method)
+
 
 1. Clone this repository to your computer.
 2. Install Python 3.10+ and Git.
