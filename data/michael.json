@@ -108,6 +108,14 @@
     },
     {
       "date": "2026-12-22",
+      "time": "15:30",
+      "horse": "Possum",
+      "owner": "Lucy Simson",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2026-12-22",
       "time": "16:00",
       "horse": "Pat",
       "owner": "Gemma Bruce",
