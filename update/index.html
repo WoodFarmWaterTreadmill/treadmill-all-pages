@@ -220,6 +220,6 @@ fetch('../../data/'+slug+'.json?'+Date.now()).then(r=>r.json()).then(data=>{
  const t=document.createElement('div');t.className='time';t.textContent=a.time;row.append(t);add('Horse',a.horse);add('Owner',a.owner);add('Product / Session',[a.product,a.sessionType].filter(Boolean).join(' · '),'session');section.append(row);});root.append(section);});
 }).catch(()=>{document.getElementById('summary').textContent='';document.getElementById('appointments').textContent='Unable to load appointments.'});
 </script></body></html>
-</script>
+</textarea>
 </body>
 </html>
