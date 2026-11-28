@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Future Booked Appointments — Wood Farm</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.summary{color:#788078;margin-top:8px;font-size:14px}
+.day{font-weight:700;font-size:20px;margin:20px 0 12px}
+.booked-row{display:grid;grid-template-columns:70px 1fr 1fr 1fr 1.2fr;gap:12px;border-top:1px solid #edf0ed;padding:12px 0;align-items:start}
+.time{font-weight:700}.label{font-size:11px;color:#788078;text-transform:uppercase;letter-spacing:.05em}.value{font-size:16px;overflow-wrap:anywhere}
+.empty{background:#fff;border:1px solid #e1e6e1;border-radius:18px;padding:24px;color:#788078;text-align:center}
+@media(max-width:700px){.booked-row{grid-template-columns:58px 1fr 1fr;gap:8px}.booked-row>div:nth-child(4),.booked-row>div:nth-child(5){grid-column:2 / 4}.value{font-size:15px}}
+</style>
+</head>
+<body><main>
+<header><a href="../staff/">← Staff diaries</a><h1>Future Booked Appointments</h1><div id="summary" class="summary">Loading appointments…</div></header>
+<div id="appointments"></div>
+</main>
+<script>
+fetch('../data/future-booked.json?'+Date.now()).then(r=>r.json()).then(data=>{
+ const root=document.getElementById('appointments');
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ const upcoming=(data.appointments||[]).filter(a=>a.horse&&a.horse.trim()&&a.owner&&a.owner.trim()&&a.date>=today);
+ document.getElementById('summary').textContent=upcoming.length+' booked appointments';
+ const groups={};upcoming.forEach(a=>(groups[a.date]??=[]).push(a));
+ if(!upcoming.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='No future booked appointments.';root.append(empty);return;}
+ Object.keys(groups).sort().forEach(date=>{
+  const d=new Date(date+'T12:00:00');const section=document.createElement('section');
+  const day=document.createElement('div');day.className='day';day.textContent=d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});section.append(day);
+  groups[date].sort((a,b)=>a.time.localeCompare(b.time)).forEach(a=>{
+   const row=document.createElement('div');row.className='booked-row';
+   const time=document.createElement('div');time.className='time';time.textContent=a.time;row.append(time);
+   [['Operator',a.operator],['Horse',a.horse],['Owner',a.owner],['Product',a.product||'—']].forEach(([label,value])=>{
+    const cell=document.createElement('div');const l=document.createElement('div');l.className='label';l.textContent=label;const v=document.createElement('div');v.className='value';v.textContent=value||'—';cell.append(l,v);row.append(cell);
+   });
+   section.append(row);
+  });
+  root.append(section);
+ });
+}).catch(()=>{document.getElementById('summary').textContent='Could not load appointments';document.getElementById('appointments').textContent='Please refresh the page.'});
+</script></body></html>
