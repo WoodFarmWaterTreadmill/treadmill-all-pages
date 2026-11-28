@@ -182,7 +182,7 @@ async function githubRequest(path, token, options={}) {
   return data;
 }
 function decodeGitHubContent(encoded) {
-  const binary=atob(encoded.replace(/\\n/g,''));
+  const binary=atob(encoded.replace(/\n/g,''));
   const bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));
   return new TextDecoder().decode(bytes);
 }
@@ -219,9 +219,9 @@ $('publish').addEventListener('click', async()=>{
     const existingNames=new Set(existingStaff.map(person=>String(person.name||'').trim().toLowerCase()));
     const newStaff=result.staffNames.filter(name=>!existingNames.has(name.trim().toLowerCase()));
     const recognition=newStaff.length
-      ? 'NEW STAFF MEMBER'+(newStaff.length===1?'':'S')+' RECOGNISED:\\n'+newStaff.map(name=>'• '+name).join('\\n')+'\\n\\nA new diary page and staff-list link will be created for '+(newStaff.length===1?'this person.':'these people.')
+      ? 'NEW STAFF MEMBER'+(newStaff.length===1?'':'S')+' RECOGNISED:\n'+newStaff.map(name=>'• '+name).join('\n')+'\n\nA new diary page and staff-list link will be created for '+(newStaff.length===1?'this person.':'these people.')
       : 'No new staff members recognised. Existing staff diaries will be updated.';
-    const preview=recognition+'\\n\\nFound '+result.count+' future appointments across '+result.staffCount+' staff member(s), and '+result.slotCount+' client availability slots.\\n\\nThis will publish horse and owner names on the public website. Continue?';
+    const preview=recognition+'\n\nFound '+result.count+' future appointments across '+result.staffCount+' staff member(s), and '+result.slotCount+' client availability slots.\n\nThis will publish horse and owner names on the public website. Continue?';
     if(!window.confirm(preview)) { status('Update cancelled. Nothing was sent to GitHub.'); return; }
     await publish(result.files,token);
     status('Finished. Published '+result.count+' appointments and '+result.slotCount+' availability slots.\n\nYour website will normally refresh within a few minutes. You can now close this page.');
