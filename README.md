@@ -81,6 +81,7 @@ Add `--no-push` to generate files locally without committing or pushing:
 
 - `/` — client availability and enquiry links
 - `/staff/` — staff diary directory
+- `/future-booked/` — all future booked appointments, grouped by date
 - `/staff/shelly/` — Shelly's diary
 - `/staff/michael/` — Michael's diary
 - Additional employee diary pages are created automatically when the update script runs.
