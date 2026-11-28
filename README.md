@@ -1,0 +1,83 @@
+# Wood Farm Treadmill Pages
+
+A lightweight replacement for the three separate diary repositories. This repository contains the public-facing pages and a local script that reads your Excel master workbook, generates the JSON files, and pushes only those generated files to GitHub.
+
+**The master Excel workbook stays on your desktop. It is not copied into this repository or uploaded to GitHub.**
+
+## One-time setup
+
+1. Clone this repository to your computer.
+2. Install Python 3.10+ and Git.
+3. Open Terminal (Mac) or Terminal / PowerShell (Windows) in the repository folder.
+4. Create a virtual environment and install the dependency:
+
+   **Mac:**
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   python -m pip install -r requirements.txt
+   ```
+
+   **Windows:**
+   ```powershell
+   py -m venv .venv
+   .venv\Scripts\activate
+   python -m pip install -r requirements.txt
+   ```
+
+5. Make sure Git is authenticated to your GitHub account.
+6. Enable GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root).
+
+## Updating the pages on a Mac
+
+After the one-time setup, either drag your latest `.xlsx` workbook onto `update_diaries.command`, or run:
+
+```bash
+./.venv/bin/python update_diaries.py "/path/to/Treadmill master excel.xlsx"
+```
+
+If macOS blocks the launcher the first time, right-click it in Finder, choose Open, and confirm.
+
+## Updating the pages on Windows
+
+Drag the workbook onto `update_diaries.bat`, or run:
+
+```powershell
+.venv\Scripts\python.exe update_diaries.py "C:\path\to\Treadmill master excel.xlsx"
+```
+
+## Test without publishing
+
+Add `--no-push` to generate files locally without committing or pushing:
+
+```bash
+.venv/bin/python update_diaries.py "/path/to/workbook.xlsx" --no-push
+```
+
+## What the script does
+
+- Finds the header row containing Date / Operator / Time.
+- Reads future appointments with a date, employee and time.
+- Treats rows with a date, employee and time but no horse, owner, session type or product as intentionally open slots for client enquiries.
+- Generates one JSON diary per employee.
+- Generates the staff directory and client availability JSON.
+- Commits and pushes only the generated public-page data.
+- Never copies the source workbook into the repository.
+
+## Pages
+
+- `/` — client availability and enquiry links
+- `/staff/` — staff diary directory
+- `/staff/shelly/` — Shelly's diary
+- `/staff/michael/` — Michael's diary
+- Additional employee diary pages are created automatically when the update script runs.
+
+## Data and privacy
+
+Only date, time, employee, horse, owner, product and session type are published. Invoice numbers, revenue, payment status, yard holds and the original workbook are not published.
+
+The staff diary pages are public, as they were in the previous setup. GitHub Pages static pages do not provide per-employee authentication by themselves.
+
+## Before switching over
+
+Check the generated pages against your current pages and confirm operator spellings in the workbook. The script does not silently merge names such as `Muchael` into `Michael`.
