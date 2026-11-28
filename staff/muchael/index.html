@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muchael's Diary | Wood Farm Water Treadmill</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <main class="container">
+    <p><a href="../../">← Home</a></p>
+    <h1>Muchael's Diary</h1>
+    <p>Upcoming appointments</p>
+    <div id="diary">Loading appointments…</div>
+  </main>
+  <script>
+    fetch('../../data/muchael.json')
+      .then(response => { if (!response.ok) throw new Error('Could not load diary'); return response.json(); })
+      .then(data => {
+        const root = document.getElementById('diary');
+        if (!data.appointments || !data.appointments.length) { root.textContent = 'No upcoming appointments.'; return; }
+        const table = document.createElement('table');
+        table.innerHTML = '<thead><tr><th>Date</th><th>Time</th><th>Horse</th><th>Owner</th></tr></thead>';
+        const body = document.createElement('tbody');
+        data.appointments.forEach(item => {
+          const row = document.createElement('tr');
+          [item.date, item.time, item.horse, item.owner].forEach(value => {
+            const cell = document.createElement('td'); cell.textContent = value || ''; row.appendChild(cell);
+          });
+          body.appendChild(row);
+        });
+        table.appendChild(body); root.replaceChildren(table);
+      })
+      .catch(() => { document.getElementById('diary').textContent = 'Diary data could not be loaded.'; });
+  </script>
+</body>
+</html>
