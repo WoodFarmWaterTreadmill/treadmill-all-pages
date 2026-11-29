@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "appointments": [
     {
       "date": "2026-12-02",
@@ -32,7 +32,7 @@
       "horse": "Amira",
       "owner": "Zoe Kerboul",
       "product": "Treadmill",
-      "sessionType": ""
+      "sessionType": "1 of 3"
     },
     {
       "date": "2026-12-02",
@@ -80,7 +80,7 @@
       "horse": "Possum",
       "owner": "Lucy Simson",
       "product": "Treadmill",
-      "sessionType": "1 of 10"
+      "sessionType": "2 of 10"
     },
     {
       "date": "2026-12-03",
@@ -199,8 +199,8 @@
       "time": "10:30",
       "horse": "Possum",
       "owner": "Lucy Simson",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "4 of 10"
     },
     {
       "date": "2026-12-10",
@@ -295,8 +295,8 @@
       "time": "10:30",
       "horse": "Possum",
       "owner": "Lucy Simson",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "6 of 10"
     },
     {
       "date": "2026-12-17",
