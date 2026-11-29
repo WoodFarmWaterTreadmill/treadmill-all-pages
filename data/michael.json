@@ -1,7 +1,15 @@
 {
   "therapist": "Michael",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "appointments": [
+    {
+      "date": "2026-11-30",
+      "time": "15:30",
+      "horse": "Possum",
+      "owner": "Lucy Simson",
+      "product": "Treadmill",
+      "sessionType": "1 of 10"
+    },
     {
       "date": "2026-12-01",
       "time": "11:00",
@@ -60,11 +68,19 @@
     },
     {
       "date": "2026-12-08",
-      "time": "15:30",
+      "time": "15:00",
       "horse": "Eldorado",
       "owner": "Lara Roberts",
       "product": "Treadmill",
       "sessionType": "5 of 10"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:30",
+      "horse": "Possum",
+      "owner": "Lucy Simson",
+      "product": "Treadmill",
+      "sessionType": "3 of 10"
     },
     {
       "date": "2026-12-08",
@@ -103,16 +119,16 @@
       "time": "10:30",
       "horse": "Possum",
       "owner": "Lucy Simson",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "5 of 10"
     },
     {
       "date": "2026-12-22",
       "time": "15:30",
       "horse": "Possum",
       "owner": "Lucy Simson",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "7 of 10"
     },
     {
       "date": "2026-12-22",
