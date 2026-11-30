@@ -1,6 +1,6 @@
 {
   "therapist": "Michael",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "appointments": [
     {
       "date": "2026-11-30",
@@ -9,62 +9,6 @@
       "owner": "Lucy Simson",
       "product": "Treadmill",
       "sessionType": "1 of 10"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "11:00",
-      "horse": "Uno",
-      "owner": "Teri Smith",
-      "product": "Treadmill",
-      "sessionType": ""
-    },
-    {
-      "date": "2026-12-01",
-      "time": "11:30",
-      "horse": "Toucan",
-      "owner": "Royale Equine",
-      "product": "Treadmill",
-      "sessionType": ""
-    },
-    {
-      "date": "2026-12-01",
-      "time": "12:30",
-      "horse": "Jeff",
-      "owner": "Kerry Dodimead",
-      "product": "Treadmill",
-      "sessionType": "4 of 10"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "13:00",
-      "horse": "Max",
-      "owner": "Kerry Dodimead",
-      "product": "Treadmill",
-      "sessionType": "5 of 10"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "13:30",
-      "horse": "Grace",
-      "owner": "Kerry Dodimead",
-      "product": "Treadmill",
-      "sessionType": "6 of 10"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "14:00",
-      "horse": "Maggie",
-      "owner": "Kerry Dodimead",
-      "product": "Treadmill",
-      "sessionType": "7 of 10"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "15:00",
-      "horse": "Mouse",
-      "owner": "Lauren Turnbull",
-      "product": "Treadmill",
-      "sessionType": "2 of 3"
     },
     {
       "date": "2026-12-08",
