@@ -139,6 +139,14 @@
       "sessionType": "4 of 10"
     },
     {
+      "date": "2026-12-03",
+      "time": "14:30",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "Treadmill",
+      "sessionType": ""
+    },
+    {
       "date": "2026-12-09",
       "time": "10:00",
       "horse": "Caspar",
@@ -185,6 +193,14 @@
       "owner": "Katie Powell",
       "product": "Treadmill",
       "sessionType": "6 of 10"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "09:30",
+      "horse": "Amira",
+      "owner": "Zoe Kerboul",
+      "product": "Treadmill",
+      "sessionType": "2 of 3"
     },
     {
       "date": "2026-12-10",
@@ -249,6 +265,14 @@
       "owner": "Tania",
       "product": "Treadmill",
       "sessionType": "5 of 10"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "10:30",
+      "horse": "Amira",
+      "owner": "Zoe Kerboul",
+      "product": "Treadmill",
+      "sessionType": "3 of 3"
     },
     {
       "date": "2026-12-16",
