@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "appointments": [
     {
       "date": "2026-11-30",
@@ -7,62 +7,6 @@
       "operator": "Michael",
       "horse": "Possum",
       "owner": "Lucy Simson",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "11:00",
-      "operator": "Michael",
-      "horse": "Uno",
-      "owner": "Teri Smith",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "11:30",
-      "operator": "Michael",
-      "horse": "Toucan",
-      "owner": "Royale Equine",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "12:30",
-      "operator": "Michael",
-      "horse": "Jeff",
-      "owner": "Kerry Dodimead",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "13:00",
-      "operator": "Michael",
-      "horse": "Max",
-      "owner": "Kerry Dodimead",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "13:30",
-      "operator": "Michael",
-      "horse": "Grace",
-      "owner": "Kerry Dodimead",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "14:00",
-      "operator": "Michael",
-      "horse": "Maggie",
-      "owner": "Kerry Dodimead",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "15:00",
-      "operator": "Michael",
-      "horse": "Mouse",
-      "owner": "Lauren Turnbull",
       "product": "Treadmill"
     },
     {
