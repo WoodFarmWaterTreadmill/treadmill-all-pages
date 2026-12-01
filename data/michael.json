@@ -1,15 +1,7 @@
 {
   "therapist": "Michael",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "appointments": [
-    {
-      "date": "2026-11-30",
-      "time": "15:30",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill",
-      "sessionType": "1 of 10"
-    },
     {
       "date": "2026-12-08",
       "time": "15:00",
