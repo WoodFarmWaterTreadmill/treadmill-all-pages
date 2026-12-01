@@ -1,14 +1,6 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "appointments": [
-    {
-      "date": "2026-11-30",
-      "time": "15:30",
-      "operator": "Michael",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill"
-    },
     {
       "date": "2026-12-02",
       "time": "10:00",
@@ -56,6 +48,14 @@
       "horse": "Eldorado",
       "owner": "Lara Roberts",
       "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "13:00",
+      "operator": "Shelly",
+      "horse": "Skye",
+      "owner": "Katie Silk",
+      "product": ""
     },
     {
       "date": "2026-12-03",
