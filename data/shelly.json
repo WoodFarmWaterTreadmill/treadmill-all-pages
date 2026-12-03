@@ -1,63 +1,7 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "appointments": [
-    {
-      "date": "2026-12-02",
-      "time": "10:00",
-      "horse": "Misty",
-      "owner": "Tania Nash",
-      "product": "Treadmill",
-      "sessionType": "3 of 10"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "10:30",
-      "horse": "Luna",
-      "owner": "Victoria Zawoda",
-      "product": "Treadmill",
-      "sessionType": "3 of 10"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "11:00",
-      "horse": "Gordon",
-      "owner": "Grace Millar",
-      "product": "Treadmill",
-      "sessionType": "6 of 6"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "11:30",
-      "horse": "Amira",
-      "owner": "Zoe Kerboul",
-      "product": "Treadmill",
-      "sessionType": "1 of 3"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "12:00",
-      "horse": "Trump",
-      "owner": "Cheryl Noble",
-      "product": "Treadmill",
-      "sessionType": "2 of 10"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "12:30",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
-      "product": "Treadmill",
-      "sessionType": "3 of 10"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "13:00",
-      "horse": "Skye",
-      "owner": "Katie Silk",
-      "product": "",
-      "sessionType": ""
-    },
     {
       "date": "2026-12-03",
       "time": "09:00",
@@ -249,6 +193,14 @@
       "owner": "Tania Nash",
       "product": "Treadmill",
       "sessionType": "4 of 10"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "12:30",
+      "horse": "König",
+      "owner": "Liz Diegutis",
+      "product": "Treadmill",
+      "sessionType": "1 of 10"
     },
     {
       "date": "2026-12-10",
