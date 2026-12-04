@@ -1,110 +1,14 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "appointments": [
-    {
-      "date": "2026-12-03",
-      "time": "09:00",
-      "horse": "Freddie",
-      "owner": "Meg Robson",
-      "product": "Treadmill",
-      "sessionType": "2 of 10"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "09:30",
-      "horse": "Caspar",
-      "owner": "Kelly Ratcliff",
-      "product": "Treadmill",
-      "sessionType": "1 of 6"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "10:00",
-      "horse": "Grace",
-      "owner": "Jamie Eaton",
-      "product": "Treadmill",
-      "sessionType": "8 of 10"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "10:30",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill",
-      "sessionType": "2 of 10"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "11:00",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
-      "product": "Treadmill",
-      "sessionType": "4 of 10"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "11:30",
-      "horse": "König",
-      "owner": "Liz Diegutis",
-      "product": "Treadmill",
-      "sessionType": "6 of 6"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "12:00",
-      "horse": "Freddie",
-      "owner": "Maria Lavery",
-      "product": "Treadmill",
-      "sessionType": "9 of 10"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "12:30",
-      "horse": "Mickey",
-      "owner": "Katie Powell",
-      "product": "Treadmill",
-      "sessionType": "3 of 10"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "13:00",
-      "horse": "Santonio",
-      "owner": "Katie Powell",
-      "product": "Treadmill",
-      "sessionType": "4 of 10"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "13:30",
-      "horse": "Tilda",
-      "owner": "Maddie Gray",
-      "product": "Treadmill",
-      "sessionType": "1 of 1"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "14:00",
-      "horse": "Squeaky",
-      "owner": "Cath Van Randwyck",
-      "product": "Treadmill",
-      "sessionType": "4 of 10"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "14:30",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
-      "product": "Treadmill",
-      "sessionType": ""
-    },
     {
       "date": "2026-12-09",
       "time": "10:00",
-      "horse": "Caspar",
-      "owner": "Kelly Ratcliff",
-      "product": "Treadmill",
-      "sessionType": "2 of 6"
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2026-12-09",
@@ -204,11 +108,11 @@
     },
     {
       "date": "2026-12-10",
-      "time": "13:30",
-      "horse": "Tilda",
-      "owner": "Maddie Gray",
-      "product": "Treadmill",
-      "sessionType": "1 of 1"
+      "time": "14:00",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2026-12-10",
@@ -264,7 +168,7 @@
       "horse": "Caspar",
       "owner": "Kelly Ratcliff",
       "product": "Treadmill",
-      "sessionType": "3 of 6"
+      "sessionType": "2 of 6"
     },
     {
       "date": "2026-12-17",
@@ -328,7 +232,7 @@
       "horse": "Caspar",
       "owner": "Kelly Ratcliff",
       "product": "Treadmill",
-      "sessionType": "4 of 6"
+      "sessionType": "3 of 6"
     },
     {
       "date": "2026-12-23",
@@ -392,7 +296,7 @@
       "horse": "Caspar",
       "owner": "Kelly Ratcliff",
       "product": "Treadmill",
-      "sessionType": "5 of 6"
+      "sessionType": "4 of 6"
     },
     {
       "date": "2027-01-07",
@@ -432,7 +336,7 @@
       "horse": "Caspar",
       "owner": "Kelly Ratcliff",
       "product": "Treadmill",
-      "sessionType": "6 of 6"
+      "sessionType": "5 of 6"
     },
     {
       "date": "2027-01-14",
@@ -457,6 +361,14 @@
       "owner": "Cheryl Noble",
       "product": "Treadmill",
       "sessionType": "8 of 10"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "09:30",
+      "horse": "Caspar",
+      "owner": "Kelly Ratcliff",
+      "product": "Treadmill",
+      "sessionType": "6 of 6"
     },
     {
       "date": "2027-01-27",
