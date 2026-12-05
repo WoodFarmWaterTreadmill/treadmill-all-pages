@@ -1,7 +1,15 @@
 {
   "therapist": "Michael",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "appointments": [
+    {
+      "date": "2026-12-07",
+      "time": "09:30",
+      "horse": "Mango",
+      "owner": "Sammie Steele",
+      "product": "Treadmill",
+      "sessionType": "6 of 10"
+    },
     {
       "date": "2026-12-07",
       "time": "10:00",
