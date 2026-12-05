@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "appointments": [
     {
       "date": "2026-12-09",
@@ -185,6 +185,22 @@
       "owner": "Lucy Simson",
       "product": "Treadmill",
       "sessionType": "6 of 10"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:00",
+      "horse": "Attie",
+      "owner": "Rachel Healey Harris",
+      "product": "Treadmill",
+      "sessionType": "Trial £25"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:30",
+      "horse": "Pepper",
+      "owner": "Rachel Healey Harris",
+      "product": "Treadmill",
+      "sessionType": "Trial £25"
     },
     {
       "date": "2026-12-17",
