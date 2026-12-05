@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "appointments": [
+    {
+      "date": "2026-12-07",
+      "time": "09:30",
+      "operator": "Michael",
+      "horse": "Mango",
+      "owner": "Sammie Steele",
+      "product": "Treadmill"
+    },
     {
       "date": "2026-12-07",
       "time": "10:00",
@@ -263,6 +271,22 @@
       "operator": "Shelly",
       "horse": "Possum",
       "owner": "Lucy Simson",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:00",
+      "operator": "Shelly",
+      "horse": "Attie",
+      "owner": "Rachel Healey Harris",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:30",
+      "operator": "Shelly",
+      "horse": "Pepper",
+      "owner": "Rachel Healey Harris",
       "product": "Treadmill"
     },
     {
