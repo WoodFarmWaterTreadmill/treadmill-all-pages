@@ -27,14 +27,6 @@
     },
     {
       "date": "2026-12-08",
-      "time": "15:00",
-      "operator": "Michael",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-08",
       "time": "15:30",
       "operator": "Michael",
       "horse": "Possum",
@@ -87,6 +79,14 @@
       "operator": "Shelly",
       "horse": "Gordon",
       "owner": "Grace Millar",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "11:30",
+      "operator": "Shelly",
+      "horse": "Eldorado",
+      "owner": "Lara Roberts",
       "product": "Treadmill"
     },
     {
