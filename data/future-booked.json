@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "appointments": [
     {
       "date": "2026-12-07",
@@ -7,14 +7,6 @@
       "operator": "Michael",
       "horse": "Mango",
       "owner": "Sammie Steele",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:00",
-      "operator": "Michael",
-      "horse": "Quin",
-      "owner": "Sarah Osborne",
       "product": "Treadmill"
     },
     {
@@ -79,7 +71,7 @@
       "operator": "Shelly",
       "horse": "Hero",
       "owner": "Cheryl Bezants",
-      "product": ""
+      "product": "Treadmill"
     },
     {
       "date": "2026-12-09",
@@ -183,7 +175,7 @@
       "operator": "Shelly",
       "horse": "Hero",
       "owner": "Cheryl Bezants",
-      "product": ""
+      "product": "Treadmill"
     },
     {
       "date": "2026-12-10",
@@ -191,6 +183,14 @@
       "operator": "Shelly",
       "horse": "Toby",
       "owner": "Jo Young",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "10:00",
+      "operator": "Michael",
+      "horse": "Quin",
+      "owner": "Sarah Osborne",
       "product": "Treadmill"
     },
     {
