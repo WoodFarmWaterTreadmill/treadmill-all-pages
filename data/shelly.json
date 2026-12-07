@@ -140,6 +140,14 @@
     },
     {
       "date": "2026-12-16",
+      "time": "09:30",
+      "horse": "Possum",
+      "owner": "Lucy Simson",
+      "product": "Treadmill",
+      "sessionType": "6 of 10"
+    },
+    {
+      "date": "2026-12-16",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -193,14 +201,6 @@
       "owner": "Jamie Eaton",
       "product": "Treadmill",
       "sessionType": "10 of 10"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:30",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill",
-      "sessionType": "6 of 10"
     },
     {
       "date": "2026-12-17",
@@ -284,6 +284,14 @@
     },
     {
       "date": "2026-12-30",
+      "time": "09:30",
+      "horse": "Possum",
+      "owner": "Lucy Simson",
+      "product": "Treadmill",
+      "sessionType": "8 of 10"
+    },
+    {
+      "date": "2026-12-30",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -329,6 +337,14 @@
       "owner": "Kelly Ratcliff",
       "product": "Treadmill",
       "sessionType": "4 of 6"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "10:30",
+      "horse": "Possum",
+      "owner": "Lucy Simson",
+      "product": "Treadmill",
+      "sessionType": "10 of 10"
     },
     {
       "date": "2027-01-07",
