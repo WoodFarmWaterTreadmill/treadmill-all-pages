@@ -1,6 +1,6 @@
 {
   "therapist": "Michael",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "appointments": [
     {
       "date": "2026-12-07",
@@ -9,14 +9,6 @@
       "owner": "Sammie Steele",
       "product": "Treadmill",
       "sessionType": "6 of 10"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:00",
-      "horse": "Quin",
-      "owner": "Sarah Osborne",
-      "product": "Treadmill",
-      "sessionType": "9 of 10"
     },
     {
       "date": "2026-12-07",
@@ -73,6 +65,14 @@
       "owner": "Charlotte Forrester",
       "product": "Treadmill",
       "sessionType": "2 of 6"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "10:00",
+      "horse": "Quin",
+      "owner": "Sarah Osborne",
+      "product": "Treadmill",
+      "sessionType": "9 of 10"
     },
     {
       "date": "2026-12-11",
