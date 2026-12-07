@@ -59,22 +59,6 @@
     },
     {
       "date": "2026-12-09",
-      "time": "10:00",
-      "operator": "Shelly",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "10:30",
-      "operator": "Shelly",
-      "horse": "Luna",
-      "owner": "Victoria Zawoda",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-09",
       "time": "11:00",
       "operator": "Shelly",
       "horse": "Gordon",
@@ -85,8 +69,8 @@
       "date": "2026-12-09",
       "time": "11:30",
       "operator": "Shelly",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
       "product": "Treadmill"
     },
     {
@@ -167,6 +151,22 @@
       "operator": "Shelly",
       "horse": "König",
       "owner": "Liz Diegutis",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "13:00",
+      "operator": "Shelly",
+      "horse": "Luna",
+      "owner": "Victoria Zawoda",
+      "product": "Sea Climate"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "13:30",
+      "operator": "Shelly",
+      "horse": "Luna",
+      "owner": "Victoria Zawoda",
       "product": "Treadmill"
     },
     {
