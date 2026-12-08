@@ -187,6 +187,14 @@
       "sessionType": "10 of 10"
     },
     {
+      "date": "2026-12-16",
+      "time": "12:30",
+      "horse": "Hero",
+      "owner": "Chery Bezants",
+      "product": "Treadmill",
+      "sessionType": "4 of 4"
+    },
+    {
       "date": "2026-12-17",
       "time": "09:30",
       "horse": "Caspar",
@@ -204,19 +212,11 @@
     },
     {
       "date": "2026-12-17",
-      "time": "11:00",
-      "horse": "Attie",
-      "owner": "Rachel Healey Harris",
-      "product": "Treadmill",
-      "sessionType": "Trial £25"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "11:30",
-      "horse": "Pepper",
-      "owner": "Rachel Healey Harris",
-      "product": "Treadmill",
-      "sessionType": "Trial £25"
+      "time": "10:30",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2026-12-17",
@@ -321,6 +321,22 @@
       "owner": "Cheryl Noble",
       "product": "Treadmill",
       "sessionType": "5 of 10"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "10:30",
+      "horse": "Attie",
+      "owner": "Rachel Healey Harris",
+      "product": "Treadmill",
+      "sessionType": "Trial £25"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "11:00",
+      "horse": "Pepper",
+      "owner": "Rachel Healey Harris",
+      "product": "Treadmill",
+      "sessionType": "Trial £25"
     },
     {
       "date": "2027-01-06",
