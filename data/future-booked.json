@@ -250,6 +250,14 @@
       "product": "Treadmill"
     },
     {
+      "date": "2026-12-16",
+      "time": "12:30",
+      "operator": "Shelly",
+      "horse": "Hero",
+      "owner": "Chery Bezants",
+      "product": "Treadmill"
+    },
+    {
       "date": "2026-12-17",
       "time": "09:30",
       "operator": "Shelly",
@@ -267,19 +275,11 @@
     },
     {
       "date": "2026-12-17",
-      "time": "11:00",
+      "time": "10:30",
       "operator": "Shelly",
-      "horse": "Attie",
-      "owner": "Rachel Healey Harris",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "11:30",
-      "operator": "Shelly",
-      "horse": "Pepper",
-      "owner": "Rachel Healey Harris",
-      "product": "Treadmill"
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": ""
     },
     {
       "date": "2026-12-17",
@@ -415,6 +415,22 @@
       "operator": "Shelly",
       "horse": "Trump",
       "owner": "Cheryl Noble",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "10:30",
+      "operator": "Shelly",
+      "horse": "Attie",
+      "owner": "Rachel Healey Harris",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "11:00",
+      "operator": "Shelly",
+      "horse": "Pepper",
+      "owner": "Rachel Healey Harris",
       "product": "Treadmill"
     },
     {
