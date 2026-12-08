@@ -1,31 +1,7 @@
 {
   "therapist": "Michael",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "appointments": [
-    {
-      "date": "2026-12-07",
-      "time": "09:30",
-      "horse": "Mango",
-      "owner": "Sammie Steele",
-      "product": "Treadmill",
-      "sessionType": "6 of 10"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:30",
-      "horse": "Broadway",
-      "owner": "Amy Ward",
-      "product": "Treadmill",
-      "sessionType": "1 of 1"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:00",
-      "horse": "Pete",
-      "owner": "Amy Ward",
-      "product": "Treadmill",
-      "sessionType": "1 of 1"
-    },
     {
       "date": "2026-12-08",
       "time": "15:30",
@@ -65,6 +41,14 @@
       "owner": "Sarah Osborne",
       "product": "Treadmill",
       "sessionType": "9 of 10"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "10:30",
+      "horse": "Eldorado",
+      "owner": "Lara Roberts",
+      "product": "Treadmill",
+      "sessionType": "6 of 10"
     },
     {
       "date": "2026-12-11",
@@ -113,6 +97,14 @@
       "owner": "Charlotte Forrester",
       "product": "Treadmill",
       "sessionType": "3 of 6"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "10:00",
+      "horse": "Possum",
+      "owner": "Lucy Simson",
+      "product": "Treadmill",
+      "sessionType": "9 of 10"
     }
   ]
 }
