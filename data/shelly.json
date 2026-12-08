@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "appointments": [
     {
       "date": "2026-12-09",
@@ -257,6 +257,14 @@
       "owner": "Jo Young",
       "product": "Treadmill",
       "sessionType": "5 of 10"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "15:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "Treadmill",
+      "sessionType": ""
     },
     {
       "date": "2026-12-23",
