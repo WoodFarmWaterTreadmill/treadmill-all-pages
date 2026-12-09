@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "appointments": [
-    {
-      "date": "2026-12-08",
-      "time": "15:30",
-      "operator": "Michael",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "16:00",
-      "operator": "Michael",
-      "horse": "Pat",
-      "owner": "Gemma Bruce",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "16:30",
-      "operator": "Michael",
-      "horse": "Harry",
-      "owner": "Gemma Bruce",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "17:00",
-      "operator": "Michael",
-      "horse": "Asbo",
-      "owner": "Charlotte Forrester",
-      "product": "Treadmill"
-    },
     {
       "date": "2026-12-09",
       "time": "11:00",
@@ -434,6 +402,14 @@
       "product": "Treadmill"
     },
     {
+      "date": "2026-12-31",
+      "time": "11:30",
+      "operator": "Shelly",
+      "horse": "König",
+      "owner": "Liz Diegutis",
+      "product": "Treadmill"
+    },
+    {
       "date": "2027-01-04",
       "time": "10:00",
       "operator": "Michael",
@@ -471,6 +447,14 @@
       "operator": "Shelly",
       "horse": "Possum",
       "owner": "Lucy Simson",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "11:30",
+      "operator": "Shelly",
+      "horse": "König",
+      "owner": "Liz Diegutis",
       "product": "Treadmill"
     },
     {
