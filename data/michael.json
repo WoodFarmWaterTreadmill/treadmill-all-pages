@@ -1,39 +1,7 @@
 {
   "therapist": "Michael",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "appointments": [
-    {
-      "date": "2026-12-08",
-      "time": "15:30",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill",
-      "sessionType": "3 of 10"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "16:00",
-      "horse": "Pat",
-      "owner": "Gemma Bruce",
-      "product": "Treadmill",
-      "sessionType": "7 of 10"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "16:30",
-      "horse": "Harry",
-      "owner": "Gemma Bruce",
-      "product": "Treadmill",
-      "sessionType": "8 of 10"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "17:00",
-      "horse": "Asbo",
-      "owner": "Charlotte Forrester",
-      "product": "Treadmill",
-      "sessionType": "2 of 6"
-    },
     {
       "date": "2026-12-11",
       "time": "10:00",
