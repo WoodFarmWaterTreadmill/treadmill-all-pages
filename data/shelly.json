@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "appointments": [
     {
       "date": "2026-12-09",
@@ -339,6 +339,14 @@
       "sessionType": "Trial £25"
     },
     {
+      "date": "2026-12-31",
+      "time": "11:30",
+      "horse": "König",
+      "owner": "Liz Diegutis",
+      "product": "Treadmill",
+      "sessionType": "2 of 10"
+    },
+    {
       "date": "2027-01-06",
       "time": "10:00",
       "horse": "Misty",
@@ -369,6 +377,14 @@
       "owner": "Lucy Simson",
       "product": "Treadmill",
       "sessionType": "10 of 10"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "11:30",
+      "horse": "König",
+      "owner": "Liz Diegutis",
+      "product": "Treadmill",
+      "sessionType": "3 of 10"
     },
     {
       "date": "2027-01-07",
