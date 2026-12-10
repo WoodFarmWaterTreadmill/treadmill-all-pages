@@ -1,46 +1,6 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "appointments": [
-    {
-      "date": "2026-12-09",
-      "time": "11:00",
-      "operator": "Shelly",
-      "horse": "Gordon",
-      "owner": "Grace Millar",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "11:30",
-      "operator": "Shelly",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "12:00",
-      "operator": "Shelly",
-      "horse": "Trump",
-      "owner": "Cheryl Noble",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "12:30",
-      "operator": "Shelly",
-      "horse": "Mickey",
-      "owner": "Katie Powell",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "13:00",
-      "operator": "Shelly",
-      "horse": "Santonio",
-      "owner": "Katie Powell",
-      "product": "Treadmill"
-    },
     {
       "date": "2026-12-10",
       "time": "09:30",
@@ -290,14 +250,6 @@
       "product": "Treadmill"
     },
     {
-      "date": "2026-12-17",
-      "time": "15:00",
-      "operator": "Shelly",
-      "horse": "Rosa",
-      "owner": "Charlotte Rosenblatt",
-      "product": "Treadmill"
-    },
-    {
       "date": "2026-12-22",
       "time": "15:30",
       "operator": "Michael",
@@ -351,6 +303,14 @@
       "operator": "Shelly",
       "horse": "Eldorado",
       "owner": "Lara Roberts",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:00",
+      "operator": "Shelly",
+      "horse": "König",
+      "owner": "Liz Diegutis",
       "product": "Treadmill"
     },
     {
@@ -499,6 +459,14 @@
     },
     {
       "date": "2027-01-14",
+      "time": "11:30",
+      "operator": "Shelly",
+      "horse": "König",
+      "owner": "Liz Diegutis",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2027-01-14",
       "time": "12:30",
       "operator": "Shelly",
       "horse": "Freddie",
@@ -527,6 +495,14 @@
       "operator": "Shelly",
       "horse": "Caspar",
       "owner": "Kelly Ratcliff",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "11:30",
+      "operator": "Shelly",
+      "horse": "König",
+      "owner": "Liz Diegutis",
       "product": "Treadmill"
     },
     {
