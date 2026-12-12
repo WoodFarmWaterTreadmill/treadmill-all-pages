@@ -1,31 +1,7 @@
 {
   "therapist": "Michael",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "appointments": [
-    {
-      "date": "2026-12-11",
-      "time": "10:00",
-      "horse": "Quin",
-      "owner": "Sarah Osborne",
-      "product": "Treadmill",
-      "sessionType": "9 of 10"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "10:30",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
-      "product": "Treadmill",
-      "sessionType": "6 of 10"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "14:00",
-      "horse": "Squeaky",
-      "owner": "Cath Van Randwyck",
-      "product": "Treadmill",
-      "sessionType": "5 of 10"
-    },
     {
       "date": "2026-12-14",
       "time": "10:30",
