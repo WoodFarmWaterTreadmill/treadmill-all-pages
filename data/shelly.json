@@ -252,7 +252,7 @@
     },
     {
       "date": "2027-01-07",
-      "time": "12:30",
+      "time": "13:00",
       "horse": "Mickey",
       "owner": "Katie Powell",
       "product": "Treadmill",
@@ -260,7 +260,7 @@
     },
     {
       "date": "2027-01-07",
-      "time": "13:00",
+      "time": "13:30",
       "horse": "Santonio",
       "owner": "Katie Powell",
       "product": "Treadmill",
@@ -497,6 +497,22 @@
       "owner": "Tania",
       "product": "Treadmill",
       "sessionType": "3 of 10"
+    },
+    {
+      "date": "2027-02-18",
+      "time": "13:00",
+      "horse": "Mickey",
+      "owner": "Katie Powell",
+      "product": "Treadmill",
+      "sessionType": "9 of 10"
+    },
+    {
+      "date": "2027-02-18",
+      "time": "13:30",
+      "horse": "Santonio",
+      "owner": "Katie Powell",
+      "product": "Treadmill",
+      "sessionType": "10 of 10"
     },
     {
       "date": "2027-02-24",
