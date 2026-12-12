@@ -299,7 +299,7 @@
     },
     {
       "date": "2027-01-07",
-      "time": "12:30",
+      "time": "13:00",
       "operator": "Shelly",
       "horse": "Mickey",
       "owner": "Katie Powell",
@@ -307,7 +307,7 @@
     },
     {
       "date": "2027-01-07",
-      "time": "13:00",
+      "time": "13:30",
       "operator": "Shelly",
       "horse": "Santonio",
       "owner": "Katie Powell",
@@ -543,6 +543,22 @@
       "operator": "Shelly",
       "horse": "Misty",
       "owner": "Tania",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2027-02-18",
+      "time": "13:00",
+      "operator": "Shelly",
+      "horse": "Mickey",
+      "owner": "Katie Powell",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2027-02-18",
+      "time": "13:30",
+      "operator": "Shelly",
+      "horse": "Santonio",
+      "owner": "Katie Powell",
       "product": "Treadmill"
     },
     {
