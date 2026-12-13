@@ -84,6 +84,22 @@
     },
     {
       "date": "2026-12-17",
+      "time": "11:00",
+      "horse": "Luna",
+      "owner": "Victoria Zawoda",
+      "product": "Treadmill",
+      "sessionType": "5 of 10"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:30",
+      "horse": "Skye",
+      "owner": "Katie Silk",
+      "product": "Treadmill",
+      "sessionType": "n/a"
+    },
+    {
+      "date": "2026-12-17",
       "time": "12:30",
       "horse": "Freddie",
       "owner": "Meg Robson",
@@ -153,6 +169,14 @@
       "owner": "Liz Diegutis",
       "product": "Treadmill",
       "sessionType": "2 of 10"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:30",
+      "horse": "Luna",
+      "owner": "Victoria Zawoda",
+      "product": "Treadmill",
+      "sessionType": "6 of 10"
     },
     {
       "date": "2026-12-30",
