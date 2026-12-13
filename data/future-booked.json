@@ -91,6 +91,22 @@
     },
     {
       "date": "2026-12-17",
+      "time": "11:00",
+      "operator": "Shelly",
+      "horse": "Luna",
+      "owner": "Victoria Zawoda",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:30",
+      "operator": "Shelly",
+      "horse": "Skye",
+      "owner": "Katie Silk",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-17",
       "time": "12:30",
       "operator": "Shelly",
       "horse": "Freddie",
@@ -191,6 +207,14 @@
       "operator": "Shelly",
       "horse": "König",
       "owner": "Liz Diegutis",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:30",
+      "operator": "Shelly",
+      "horse": "Luna",
+      "owner": "Victoria Zawoda",
       "product": "Treadmill"
     },
     {
