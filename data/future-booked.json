@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "appointments": [
     {
       "date": "2026-12-14",
@@ -250,6 +250,14 @@
       "product": "Treadmill"
     },
     {
+      "date": "2026-12-31",
+      "time": "14:30",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
       "date": "2027-01-04",
       "time": "10:00",
       "operator": "Michael",
@@ -315,6 +323,14 @@
     },
     {
       "date": "2027-01-07",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
+      "date": "2027-01-07",
       "time": "14:30",
       "operator": "Shelly",
       "horse": "Toby",
@@ -379,6 +395,14 @@
     },
     {
       "date": "2027-01-14",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
+      "date": "2027-01-14",
       "time": "14:30",
       "operator": "Shelly",
       "horse": "Toby",
@@ -435,6 +459,14 @@
     },
     {
       "date": "2027-01-21",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
+      "date": "2027-01-21",
       "time": "14:30",
       "operator": "Shelly",
       "horse": "Toby",
@@ -483,6 +515,14 @@
     },
     {
       "date": "2027-01-28",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
+      "date": "2027-01-28",
       "time": "14:30",
       "operator": "Shelly",
       "horse": "Toby",
@@ -528,6 +568,14 @@
       "horse": "Santonio",
       "owner": "Katie Powell",
       "product": "Treadmill"
+    },
+    {
+      "date": "2027-02-11",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
     },
     {
       "date": "2027-02-11",
@@ -562,6 +610,14 @@
       "product": "Treadmill"
     },
     {
+      "date": "2027-02-18",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
       "date": "2027-02-24",
       "time": "10:00",
       "operator": "Shelly",
@@ -578,12 +634,28 @@
       "product": "Treadmill"
     },
     {
+      "date": "2027-02-25",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
       "date": "2027-03-03",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
       "owner": "Tania",
       "product": "Treadmill"
+    },
+    {
+      "date": "2027-03-04",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
     },
     {
       "date": "2027-03-10",
@@ -602,12 +674,28 @@
       "product": "Treadmill"
     },
     {
+      "date": "2027-03-11",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
       "date": "2027-03-17",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
       "owner": "Tania",
       "product": "Treadmill"
+    },
+    {
+      "date": "2027-03-18",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
     },
     {
       "date": "2027-03-24",
@@ -624,6 +712,14 @@
       "horse": "Freddie",
       "owner": "Meg Robson",
       "product": "Treadmill"
+    },
+    {
+      "date": "2027-03-25",
+      "time": "14:00",
+      "operator": "Shelly",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": ""
     }
   ]
 }
