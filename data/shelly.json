@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "appointments": [
     {
       "date": "2026-12-16",
@@ -211,6 +211,14 @@
       "sessionType": "3 of 10"
     },
     {
+      "date": "2026-12-31",
+      "time": "14:30",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
+    },
+    {
       "date": "2027-01-06",
       "time": "10:00",
       "horse": "Misty",
@@ -265,6 +273,14 @@
       "owner": "Katie Powell",
       "product": "Treadmill",
       "sessionType": "10 of 10"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2027-01-07",
@@ -332,6 +348,14 @@
     },
     {
       "date": "2027-01-14",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-01-14",
       "time": "14:30",
       "horse": "Toby",
       "owner": "Jo Young",
@@ -388,6 +412,14 @@
     },
     {
       "date": "2027-01-21",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-01-21",
       "time": "14:30",
       "horse": "Toby",
       "owner": "Jo Young",
@@ -433,6 +465,14 @@
       "owner": "Katie Powell",
       "product": "Treadmill",
       "sessionType": "6 of 10"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2027-01-28",
@@ -484,6 +524,14 @@
     },
     {
       "date": "2027-02-11",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-02-11",
       "time": "14:30",
       "horse": "Toby",
       "owner": "Jo Young",
@@ -515,6 +563,14 @@
       "sessionType": "10 of 10"
     },
     {
+      "date": "2027-02-18",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
+    },
+    {
       "date": "2027-02-24",
       "time": "10:00",
       "horse": "Misty",
@@ -531,12 +587,28 @@
       "sessionType": "8 of 10"
     },
     {
+      "date": "2027-02-25",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
+    },
+    {
       "date": "2027-03-03",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
       "product": "Treadmill",
       "sessionType": "5 of 10"
+    },
+    {
+      "date": "2027-03-04",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2027-03-10",
@@ -555,12 +627,28 @@
       "sessionType": "9 of 10"
     },
     {
+      "date": "2027-03-11",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
+    },
+    {
       "date": "2027-03-17",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
       "product": "Treadmill",
       "sessionType": "7 of 10"
+    },
+    {
+      "date": "2027-03-18",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2027-03-24",
@@ -577,6 +665,14 @@
       "owner": "Meg Robson",
       "product": "Treadmill",
       "sessionType": "10 of 10"
+    },
+    {
+      "date": "2027-03-25",
+      "time": "14:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "",
+      "sessionType": ""
     }
   ]
 }
