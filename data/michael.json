@@ -1,14 +1,14 @@
 {
   "therapist": "Michael",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "appointments": [
     {
-      "date": "2026-12-14",
-      "time": "10:30",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
+      "date": "2026-12-22",
+      "time": "15:00",
+      "horse": "Smartie",
+      "owner": "Izzy Robertson",
       "product": "Treadmill",
-      "sessionType": "5 of 10"
+      "sessionType": "5 of 6"
     },
     {
       "date": "2026-12-22",
