@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "appointments": [
     {
       "date": "2026-12-16",
@@ -273,6 +273,14 @@
       "owner": "Lucy Simson",
       "product": "Treadmill",
       "sessionType": "10 of 10"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "11:00",
+      "horse": "Smartie",
+      "owner": "Izzy Robertson",
+      "product": "Treadmill",
+      "sessionType": "6 of 6"
     },
     {
       "date": "2027-01-07",
