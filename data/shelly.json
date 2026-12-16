@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "appointments": [
     {
       "date": "2026-12-16",
@@ -33,14 +33,6 @@
       "owner": "Lara Roberts",
       "product": "Treadmill",
       "sessionType": "7 of 10"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "11:30",
-      "horse": "Trump",
-      "owner": "Cheryl Noble",
-      "product": "Treadmill",
-      "sessionType": "4 of 10"
     },
     {
       "date": "2026-12-16",
@@ -100,6 +92,14 @@
     },
     {
       "date": "2026-12-17",
+      "time": "12:00",
+      "horse": "Trump",
+      "owner": "Cheryl Noble",
+      "product": "Treadmill",
+      "sessionType": "4 of 10"
+    },
+    {
+      "date": "2026-12-17",
       "time": "12:30",
       "horse": "Freddie",
       "owner": "Meg Robson",
@@ -137,6 +137,22 @@
       "owner": "Jo Young",
       "product": "Treadmill",
       "sessionType": "5 of 10"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "15:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "Treadmill",
+      "sessionType": ""
+    },
+    {
+      "date": "2026-12-23",
+      "time": "09:00",
+      "horse": "Rosa",
+      "owner": "Charlotte Rosenblatt",
+      "product": "Treadmill",
+      "sessionType": ""
     },
     {
       "date": "2026-12-23",
