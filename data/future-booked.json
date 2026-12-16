@@ -195,6 +195,14 @@
     },
     {
       "date": "2026-12-23",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": ""
+    },
+    {
+      "date": "2026-12-23",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Caspar",
