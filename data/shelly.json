@@ -156,6 +156,14 @@
     },
     {
       "date": "2026-12-23",
+      "time": "09:30",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2026-12-23",
       "time": "10:00",
       "horse": "Caspar",
       "owner": "Kelly Ratcliff",
