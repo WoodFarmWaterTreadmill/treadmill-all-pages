@@ -1,55 +1,7 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "appointments": [
-    {
-      "date": "2026-12-16",
-      "time": "09:30",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill",
-      "sessionType": "6 of 10"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "10:00",
-      "horse": "Misty",
-      "owner": "Tania",
-      "product": "Treadmill",
-      "sessionType": "5 of 10"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "10:30",
-      "horse": "Amira",
-      "owner": "Zoe Kerboul",
-      "product": "Treadmill",
-      "sessionType": "3 of 3"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "11:00",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
-      "product": "Treadmill",
-      "sessionType": "7 of 10"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "12:00",
-      "horse": "Freddie",
-      "owner": "Maria Lavery",
-      "product": "Treadmill",
-      "sessionType": "10 of 10"
-    },
-    {
-      "date": "2026-12-16",
-      "time": "12:30",
-      "horse": "Hero",
-      "owner": "Chery Bezants",
-      "product": "Treadmill",
-      "sessionType": "4 of 4"
-    },
     {
       "date": "2026-12-17",
       "time": "09:30",
@@ -71,8 +23,8 @@
       "time": "10:30",
       "horse": "Hero",
       "owner": "Cheryl Bezants",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "1 of 10"
     },
     {
       "date": "2026-12-17",
@@ -159,8 +111,8 @@
       "time": "09:30",
       "horse": "Hero",
       "owner": "Cheryl Bezants",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "2 of 10"
     },
     {
       "date": "2026-12-23",
@@ -185,6 +137,14 @@
       "owner": "Lara Roberts",
       "product": "Treadmill",
       "sessionType": "8 of 10"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "11:30",
+      "horse": "4 year old",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "Trial £25"
     },
     {
       "date": "2026-12-23",
@@ -228,6 +188,14 @@
     },
     {
       "date": "2026-12-30",
+      "time": "11:00",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "Treadmill",
+      "sessionType": "4 of 10"
+    },
+    {
+      "date": "2026-12-30",
       "time": "12:00",
       "horse": "Trump",
       "owner": "Cheryl Noble",
@@ -257,6 +225,22 @@
       "owner": "Liz Diegutis",
       "product": "Treadmill",
       "sessionType": "3 of 10"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2026-12-31",
+      "time": "14:00",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "Treadmill",
+      "sessionType": "5 of 10"
     },
     {
       "date": "2026-12-31",
@@ -313,6 +297,14 @@
       "owner": "Liz Diegutis",
       "product": "Treadmill",
       "sessionType": "4 of 10"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2027-01-07",
@@ -380,6 +372,14 @@
     },
     {
       "date": "2027-01-14",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-01-14",
       "time": "12:30",
       "horse": "Freddie",
       "owner": "Meg Robson",
@@ -452,6 +452,14 @@
     },
     {
       "date": "2027-01-21",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-01-21",
       "time": "13:00",
       "horse": "Mickey",
       "owner": "Katie Powell",
@@ -497,6 +505,14 @@
       "owner": "Cheryl Noble",
       "product": "Treadmill",
       "sessionType": "9 of 10"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2027-01-28",
@@ -556,6 +572,14 @@
     },
     {
       "date": "2027-02-11",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-02-11",
       "time": "12:30",
       "horse": "Freddie",
       "owner": "Meg Robson",
@@ -604,6 +628,14 @@
     },
     {
       "date": "2027-02-18",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-02-18",
       "time": "13:00",
       "horse": "Mickey",
       "owner": "Katie Powell",
@@ -636,6 +668,14 @@
     },
     {
       "date": "2027-02-25",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-02-25",
       "time": "12:30",
       "horse": "Freddie",
       "owner": "Meg Robson",
@@ -660,6 +700,14 @@
     },
     {
       "date": "2027-03-04",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
+    },
+    {
+      "date": "2027-03-04",
       "time": "14:00",
       "horse": "Rosa",
       "owner": "Charlotte Rosenblatt",
@@ -673,6 +721,14 @@
       "owner": "Tania",
       "product": "Treadmill",
       "sessionType": "6 of 10"
+    },
+    {
+      "date": "2027-03-11",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2027-03-11",
@@ -697,6 +753,14 @@
       "owner": "Tania",
       "product": "Treadmill",
       "sessionType": "7 of 10"
+    },
+    {
+      "date": "2027-03-18",
+      "time": "12:00",
+      "horse": "Freddie",
+      "owner": "Maria Lavery",
+      "product": "",
+      "sessionType": ""
     },
     {
       "date": "2027-03-18",
