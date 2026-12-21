@@ -1,102 +1,6 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "appointments": [
-    {
-      "date": "2026-12-17",
-      "time": "09:30",
-      "operator": "Shelly",
-      "horse": "Caspar",
-      "owner": "Kelly Ratcliff",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:00",
-      "operator": "Shelly",
-      "horse": "Grace",
-      "owner": "Jamie Eaton",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:30",
-      "operator": "Shelly",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "11:00",
-      "operator": "Shelly",
-      "horse": "Luna",
-      "owner": "Victoria Zawoda",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "11:30",
-      "operator": "Shelly",
-      "horse": "Skye",
-      "owner": "Katie Silk",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:00",
-      "operator": "Shelly",
-      "horse": "Trump",
-      "owner": "Cheryl Noble",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:30",
-      "operator": "Shelly",
-      "horse": "Freddie",
-      "owner": "Meg Robson",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "13:00",
-      "operator": "Shelly",
-      "horse": "Mickey",
-      "owner": "Katie Powell",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "13:30",
-      "operator": "Shelly",
-      "horse": "Santonio",
-      "owner": "Katie Powell",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "14:00",
-      "operator": "Shelly",
-      "horse": "Squeaky",
-      "owner": "Cath Van Randwyck",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "14:30",
-      "operator": "Shelly",
-      "horse": "Toby",
-      "owner": "Jo Young",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "15:00",
-      "operator": "Shelly",
-      "horse": "Rosa",
-      "owner": "Charlotte Rosenblatt",
-      "product": "Treadmill"
-    },
     {
       "date": "2026-12-22",
       "time": "15:00",
@@ -111,22 +15,6 @@
       "operator": "Michael",
       "horse": "Possum",
       "owner": "Lucy Simson",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "16:00",
-      "operator": "Michael",
-      "horse": "Pat",
-      "owner": "Gemma Bruce",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "16:30",
-      "operator": "Michael",
-      "horse": "Harry",
-      "owner": "Gemma Bruce",
       "product": "Treadmill"
     },
     {
