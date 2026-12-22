@@ -292,14 +292,6 @@
     },
     {
       "date": "2027-01-14",
-      "time": "10:30",
-      "horse": "Jack",
-      "owner": "Kylie Brown",
-      "product": "",
-      "sessionType": ""
-    },
-    {
-      "date": "2027-01-14",
       "time": "11:30",
       "horse": "König",
       "owner": "Liz Diegutis",
@@ -396,14 +388,6 @@
     },
     {
       "date": "2027-01-21",
-      "time": "10:30",
-      "horse": "Jack",
-      "owner": "Kylie Brown",
-      "product": "",
-      "sessionType": ""
-    },
-    {
-      "date": "2027-01-21",
       "time": "11:30",
       "horse": "König",
       "owner": "Liz Diegutis",
@@ -481,14 +465,6 @@
       "owner": "Kylie Brown",
       "product": "",
       "sessionType": "3 of 6"
-    },
-    {
-      "date": "2027-01-28",
-      "time": "10:30",
-      "horse": "Jack",
-      "owner": "Kylie Brown",
-      "product": "",
-      "sessionType": ""
     },
     {
       "date": "2027-01-28",
