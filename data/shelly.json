@@ -4,14 +4,6 @@
   "appointments": [
     {
       "date": "2026-12-23",
-      "time": "09:00",
-      "horse": "Rosa",
-      "owner": "Charlotte Rosenblatt",
-      "product": "Treadmill",
-      "sessionType": ""
-    },
-    {
-      "date": "2026-12-23",
       "time": "09:30",
       "horse": "Hero",
       "owner": "Cheryl Bezants",
