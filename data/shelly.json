@@ -252,6 +252,14 @@
     },
     {
       "date": "2027-01-13",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "1 of 10"
+    },
+    {
+      "date": "2027-01-13",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -348,6 +356,14 @@
     },
     {
       "date": "2027-01-20",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "2 of 10"
+    },
+    {
+      "date": "2027-01-20",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -436,6 +452,14 @@
     },
     {
       "date": "2027-01-27",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "3 of 10"
+    },
+    {
+      "date": "2027-01-27",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -513,6 +537,14 @@
       "owner": "Jo Young",
       "product": "Treadmill",
       "sessionType": "9 of 10"
+    },
+    {
+      "date": "2027-02-10",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "4 of 10"
     },
     {
       "date": "2027-02-10",
@@ -596,6 +628,14 @@
     },
     {
       "date": "2027-02-17",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "5 of 10"
+    },
+    {
+      "date": "2027-02-17",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -652,6 +692,14 @@
     },
     {
       "date": "2027-02-24",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "6 of 10"
+    },
+    {
+      "date": "2027-02-24",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -700,6 +748,14 @@
     },
     {
       "date": "2027-03-03",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "7 of 10"
+    },
+    {
+      "date": "2027-03-03",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -721,6 +777,14 @@
       "owner": "Charlotte Rosenblatt",
       "product": "",
       "sessionType": ""
+    },
+    {
+      "date": "2027-03-10",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "8 of 109"
     },
     {
       "date": "2027-03-10",
@@ -756,6 +820,14 @@
     },
     {
       "date": "2027-03-17",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "9 of 10"
+    },
+    {
+      "date": "2027-03-17",
       "time": "10:00",
       "horse": "Misty",
       "owner": "Tania",
@@ -777,6 +849,14 @@
       "owner": "Charlotte Rosenblatt",
       "product": "",
       "sessionType": ""
+    },
+    {
+      "date": "2027-03-24",
+      "time": "09:30",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": "",
+      "sessionType": "10 of 10"
     },
     {
       "date": "2027-03-24",
