@@ -283,6 +283,14 @@
     },
     {
       "date": "2027-01-13",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": ""
+    },
+    {
+      "date": "2027-01-13",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
@@ -379,6 +387,14 @@
     },
     {
       "date": "2027-01-20",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": ""
+    },
+    {
+      "date": "2027-01-20",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
@@ -467,6 +483,14 @@
     },
     {
       "date": "2027-01-27",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": ""
+    },
+    {
+      "date": "2027-01-27",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
@@ -544,6 +568,14 @@
       "horse": "Toby",
       "owner": "Jo Young",
       "product": "Treadmill"
+    },
+    {
+      "date": "2027-02-10",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": ""
     },
     {
       "date": "2027-02-10",
@@ -627,6 +659,14 @@
     },
     {
       "date": "2027-02-17",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": ""
+    },
+    {
+      "date": "2027-02-17",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
@@ -683,6 +723,14 @@
     },
     {
       "date": "2027-02-24",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": ""
+    },
+    {
+      "date": "2027-02-24",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
@@ -731,6 +779,14 @@
     },
     {
       "date": "2027-03-03",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": ""
+    },
+    {
+      "date": "2027-03-03",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
@@ -751,6 +807,14 @@
       "operator": "Shelly",
       "horse": "Rosa",
       "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
+      "date": "2027-03-10",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
       "product": ""
     },
     {
@@ -787,6 +851,14 @@
     },
     {
       "date": "2027-03-17",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
+      "product": ""
+    },
+    {
+      "date": "2027-03-17",
       "time": "10:00",
       "operator": "Shelly",
       "horse": "Misty",
@@ -807,6 +879,14 @@
       "operator": "Shelly",
       "horse": "Rosa",
       "owner": "Charlotte Rosenblatt",
+      "product": ""
+    },
+    {
+      "date": "2027-03-24",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Hunter",
+      "owner": "Wendy Hems",
       "product": ""
     },
     {
