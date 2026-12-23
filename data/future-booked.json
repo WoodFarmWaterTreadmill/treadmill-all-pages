@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "appointments": [
-    {
-      "date": "2026-12-22",
-      "time": "15:00",
-      "operator": "Michael",
-      "horse": "Smartie",
-      "owner": "Izzy Robertson",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "15:30",
-      "operator": "Michael",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "17:00",
-      "operator": "Michael",
-      "horse": "Asbo",
-      "owner": "Charlotte Forrester",
-      "product": "Treadmill"
-    },
     {
       "date": "2026-12-23",
       "time": "09:30",
@@ -131,6 +107,14 @@
     },
     {
       "date": "2026-12-31",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Amira",
+      "owner": "Zoe Kerboul",
+      "product": ""
+    },
+    {
+      "date": "2026-12-31",
       "time": "10:30",
       "operator": "Shelly",
       "horse": "Attie",
@@ -168,14 +152,6 @@
       "horse": "Hero",
       "owner": "Cheryl Bezants",
       "product": "Treadmill"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:30",
-      "operator": "Shelly",
-      "horse": "Rosa",
-      "owner": "Charlotte Rosenblatt",
-      "product": ""
     },
     {
       "date": "2027-01-04",
