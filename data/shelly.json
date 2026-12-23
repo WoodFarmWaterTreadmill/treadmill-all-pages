@@ -92,6 +92,14 @@
     },
     {
       "date": "2026-12-30",
+      "time": "11:30",
+      "horse": "Eldorado",
+      "owner": "Lara Roberts",
+      "product": "Treadmill",
+      "sessionType": "9 of 10"
+    },
+    {
+      "date": "2026-12-30",
       "time": "12:00",
       "horse": "Trump",
       "owner": "Cheryl Noble",
@@ -137,6 +145,14 @@
       "owner": "Maria Lavery",
       "product": "",
       "sessionType": ""
+    },
+    {
+      "date": "2026-12-31",
+      "time": "12:30",
+      "horse": "Eldorado",
+      "owner": "Lara Roberts",
+      "product": "Treadmill",
+      "sessionType": "10 of 10"
     },
     {
       "date": "2026-12-31",
