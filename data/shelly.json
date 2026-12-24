@@ -124,6 +124,14 @@
     },
     {
       "date": "2027-01-06",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "2 of 10"
+    },
+    {
+      "date": "2027-01-06",
       "time": "12:00",
       "horse": "Trump",
       "owner": "Cheryl Noble",
@@ -228,6 +236,14 @@
     },
     {
       "date": "2027-01-13",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "3 of 10"
+    },
+    {
+      "date": "2027-01-13",
       "time": "12:00",
       "horse": "Trump",
       "owner": "Cheryl Noble",
@@ -321,6 +337,14 @@
       "owner": "Tania",
       "product": "Treadmill",
       "sessionType": "10 of 10"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "4 of 10"
     },
     {
       "date": "2027-01-20",
@@ -492,6 +516,14 @@
     },
     {
       "date": "2027-02-10",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "5 of 10"
+    },
+    {
+      "date": "2027-02-10",
       "time": "12:00",
       "horse": "Trump",
       "owner": "Cheryl Noble",
@@ -643,6 +675,14 @@
       "sessionType": "4 of 10"
     },
     {
+      "date": "2027-02-24",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "6 of 10"
+    },
+    {
       "date": "2027-02-25",
       "time": "10:00",
       "horse": "Geriko",
@@ -771,6 +811,14 @@
       "sessionType": "7 of 10"
     },
     {
+      "date": "2027-03-17",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "7 of 10"
+    },
+    {
       "date": "2027-03-18",
       "time": "12:00",
       "horse": "Freddie",
@@ -803,6 +851,14 @@
       "sessionType": "8 of 10"
     },
     {
+      "date": "2027-03-24",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "8 of 10"
+    },
+    {
       "date": "2027-03-25",
       "time": "12:00",
       "horse": "Freddie",
@@ -817,6 +873,22 @@
       "owner": "Charlotte Rosenblatt",
       "product": "",
       "sessionType": ""
+    },
+    {
+      "date": "2027-03-31",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "9 of 10"
+    },
+    {
+      "date": "2027-04-14",
+      "time": "10:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "10 of 10"
     }
   ]
 }
