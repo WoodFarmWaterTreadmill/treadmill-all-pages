@@ -21,11 +21,6 @@
   },
   {
     "date": "2027-01-06",
-    "time": "10:30",
-    "with": "Shelly"
-  },
-  {
-    "date": "2027-01-06",
     "time": "11:00",
     "with": "Shelly"
   },
@@ -46,11 +41,6 @@
   },
   {
     "date": "2027-01-13",
-    "time": "10:30",
-    "with": "Shelly"
-  },
-  {
-    "date": "2027-01-13",
     "time": "11:00",
     "with": "Shelly"
   },
@@ -76,11 +66,6 @@
   },
   {
     "date": "2027-01-20",
-    "time": "10:30",
-    "with": "Shelly"
-  },
-  {
-    "date": "2027-01-20",
     "time": "11:00",
     "with": "Shelly"
   },
@@ -147,11 +132,6 @@
   {
     "date": "2027-01-28",
     "time": "11:30",
-    "with": "Shelly"
-  },
-  {
-    "date": "2027-02-10",
-    "time": "10:30",
     "with": "Shelly"
   },
   {
@@ -236,11 +216,6 @@
   },
   {
     "date": "2027-02-24",
-    "time": "10:30",
-    "with": "Shelly"
-  },
-  {
-    "date": "2027-02-24",
     "time": "11:00",
     "with": "Shelly"
   },
@@ -426,11 +401,6 @@
   },
   {
     "date": "2027-03-17",
-    "time": "10:30",
-    "with": "Shelly"
-  },
-  {
-    "date": "2027-03-17",
     "time": "11:00",
     "with": "Shelly"
   },
@@ -496,11 +466,6 @@
   },
   {
     "date": "2027-03-24",
-    "time": "10:30",
-    "with": "Shelly"
-  },
-  {
-    "date": "2027-03-24",
     "time": "11:00",
     "with": "Shelly"
   },
@@ -561,6 +526,446 @@
   },
   {
     "date": "2027-03-25",
+    "time": "14:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-03-31",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-03-31",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-03-31",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-03-31",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-03-31",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-03-31",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "10:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "13:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "13:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "14:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "14:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "10:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "10:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "13:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "13:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "14:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "14:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "10:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "13:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "13:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "14:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "14:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "10:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "10:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "13:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "13:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "14:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "14:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-28",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-28",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-28",
+    "time": "10:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-28",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-28",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-28",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-28",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "09:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "10:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "10:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "11:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "11:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "12:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "12:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "13:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "13:30",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "14:00",
+    "with": "Shelly"
+  },
+  {
+    "date": "2027-04-29",
     "time": "14:30",
     "with": "Shelly"
   }
