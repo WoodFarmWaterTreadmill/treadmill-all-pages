@@ -1,63 +1,7 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "appointments": [
-    {
-      "date": "2026-12-23",
-      "time": "09:30",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
-      "product": "Treadmill",
-      "sessionType": "2 of 10"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "10:00",
-      "horse": "Caspar",
-      "owner": "Kelly Ratcliff",
-      "product": "Treadmill",
-      "sessionType": "3 of 6"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "10:30",
-      "horse": "Misty",
-      "owner": "Tania",
-      "product": "Treadmill",
-      "sessionType": "6 of 10"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "11:00",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
-      "product": "Treadmill",
-      "sessionType": "8 of 10"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "11:30",
-      "horse": "4 year old",
-      "owner": "Pen Harrison",
-      "product": "Treadmill",
-      "sessionType": "Trial £25"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "12:00",
-      "horse": "König",
-      "owner": "Liz Diegutis",
-      "product": "Treadmill",
-      "sessionType": "2 of 10"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "12:30",
-      "horse": "Luna",
-      "owner": "Victoria Zawoda",
-      "product": "Treadmill",
-      "sessionType": "6 of 10"
-    },
     {
       "date": "2026-12-30",
       "time": "09:30",
@@ -107,12 +51,20 @@
       "sessionType": "5 of 10"
     },
     {
+      "date": "2026-12-30",
+      "time": "12:30",
+      "horse": "Tucker",
+      "owner": "Pen Harrison",
+      "product": "Treadmill",
+      "sessionType": "1 of 10"
+    },
+    {
       "date": "2026-12-31",
       "time": "09:30",
       "horse": "Amira",
       "owner": "Zoe Kerboul",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "1 of 1"
     },
     {
       "date": "2026-12-31",
@@ -143,8 +95,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "1 of 10"
     },
     {
       "date": "2026-12-31",
@@ -191,7 +143,7 @@
       "time": "10:00",
       "horse": "Geriko",
       "owner": "Kylie Brown",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "Trial £25"
     },
     {
@@ -223,8 +175,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "2 of 10"
     },
     {
       "date": "2027-01-07",
@@ -263,7 +215,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "1 of 10"
     },
     {
@@ -311,8 +263,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "3 of 10"
     },
     {
       "date": "2027-01-14",
@@ -359,7 +311,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "2 of 10"
     },
     {
@@ -407,8 +359,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "4 of 10"
     },
     {
       "date": "2027-01-21",
@@ -447,7 +399,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "3 of 10"
     },
     {
@@ -479,8 +431,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "5 of 10"
     },
     {
       "date": "2027-01-28",
@@ -527,7 +479,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "4 of 10"
     },
     {
@@ -567,8 +519,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "6 of 10"
     },
     {
       "date": "2027-02-11",
@@ -615,7 +567,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "5 of 10"
     },
     {
@@ -647,8 +599,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "7 of 10"
     },
     {
       "date": "2027-02-18",
@@ -679,7 +631,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "6 of 10"
     },
     {
@@ -711,8 +663,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "8 of 10"
     },
     {
       "date": "2027-02-25",
@@ -735,7 +687,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "7 of 10"
     },
     {
@@ -751,8 +703,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "9 of 10"
     },
     {
       "date": "2027-03-04",
@@ -767,8 +719,8 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
-      "sessionType": "8 of 109"
+      "product": "Treadmill",
+      "sessionType": "8 of 10"
     },
     {
       "date": "2027-03-10",
@@ -783,8 +735,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "10 of 10"
     },
     {
       "date": "2027-03-11",
@@ -807,7 +759,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "9 of 10"
     },
     {
@@ -823,8 +775,8 @@
       "time": "12:00",
       "horse": "Freddie",
       "owner": "Maria Lavery",
-      "product": "",
-      "sessionType": ""
+      "product": "Treadmill",
+      "sessionType": "1 of 10"
     },
     {
       "date": "2027-03-18",
@@ -839,7 +791,7 @@
       "time": "09:30",
       "horse": "Hunter",
       "owner": "Wendy Hems",
-      "product": "",
+      "product": "Treadmill",
       "sessionType": "10 of 10"
     },
     {
