@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "appointments": [
     {
       "date": "2026-12-30",
@@ -68,6 +68,14 @@
     },
     {
       "date": "2026-12-31",
+      "time": "10:00",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "Treadmill",
+      "sessionType": "5 of 10"
+    },
+    {
+      "date": "2026-12-31",
       "time": "10:30",
       "horse": "Attie",
       "owner": "Rachel Healey Harris",
@@ -107,14 +115,6 @@
       "sessionType": "10 of 10"
     },
     {
-      "date": "2026-12-31",
-      "time": "14:00",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
-      "product": "Treadmill",
-      "sessionType": "5 of 10"
-    },
-    {
       "date": "2027-01-06",
       "time": "10:00",
       "horse": "Misty",
@@ -137,6 +137,14 @@
       "owner": "Cheryl Noble",
       "product": "Treadmill",
       "sessionType": "6 of 10"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "12:30",
+      "horse": "Luna",
+      "owner": "Victoria Zawoda",
+      "product": "Treadmill",
+      "sessionType": "7 of 10"
     },
     {
       "date": "2027-01-07",
