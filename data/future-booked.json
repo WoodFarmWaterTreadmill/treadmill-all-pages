@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "appointments": [
     {
       "date": "2026-12-30",
@@ -67,6 +67,14 @@
     },
     {
       "date": "2026-12-31",
+      "time": "10:00",
+      "operator": "Shelly",
+      "horse": "Hero",
+      "owner": "Cheryl Bezants",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2026-12-31",
       "time": "10:30",
       "operator": "Shelly",
       "horse": "Attie",
@@ -106,14 +114,6 @@
       "product": "Treadmill"
     },
     {
-      "date": "2026-12-31",
-      "time": "14:00",
-      "operator": "Shelly",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
-      "product": "Treadmill"
-    },
-    {
       "date": "2027-01-04",
       "time": "10:00",
       "operator": "Michael",
@@ -143,6 +143,14 @@
       "operator": "Shelly",
       "horse": "Trump",
       "owner": "Cheryl Noble",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "12:30",
+      "operator": "Shelly",
+      "horse": "Luna",
+      "owner": "Victoria Zawoda",
       "product": "Treadmill"
     },
     {
