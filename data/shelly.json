@@ -45,10 +45,10 @@
     {
       "date": "2026-12-30",
       "time": "12:00",
-      "horse": "Trump",
-      "owner": "Cheryl Noble",
+      "horse": "Skye",
+      "owner": "Katie Silk",
       "product": "Treadmill",
-      "sessionType": "5 of 10"
+      "sessionType": "n/a"
     },
     {
       "date": "2026-12-30",
@@ -69,8 +69,8 @@
     {
       "date": "2026-12-31",
       "time": "10:00",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
+      "horse": "Trump",
+      "owner": "Cheryl Noble",
       "product": "Treadmill",
       "sessionType": "5 of 10"
     },
