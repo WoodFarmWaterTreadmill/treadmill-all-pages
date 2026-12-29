@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "appointments": [
     {
       "date": "2026-12-30",
@@ -119,6 +119,14 @@
       "operator": "Michael",
       "horse": "Possum",
       "owner": "Lucy Simson",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "09:30",
+      "operator": "Shelly",
+      "horse": "Basil",
+      "owner": "Hannah Lejaismeirs",
       "product": "Treadmill"
     },
     {
