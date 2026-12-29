@@ -1,6 +1,6 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "appointments": [
     {
       "date": "2026-12-30",
@@ -113,6 +113,14 @@
       "owner": "Lara Roberts",
       "product": "Treadmill",
       "sessionType": "10 of 10"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "09:30",
+      "horse": "Basil",
+      "owner": "Hannah Lejaismeirs",
+      "product": "Treadmill",
+      "sessionType": "1 of 1"
     },
     {
       "date": "2027-01-06",
