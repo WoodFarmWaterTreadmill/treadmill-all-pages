@@ -1,7 +1,15 @@
 {
   "therapist": "Michael",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "appointments": [
+    {
+      "date": "2027-01-02",
+      "time": "09:00",
+      "horse": "Quin",
+      "owner": "Sarah Osborne",
+      "product": "Treadmill",
+      "sessionType": "10 of 10"
+    },
     {
       "date": "2027-01-04",
       "time": "10:00",
