@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "appointments": [
     {
       "date": "2026-12-30",
@@ -111,6 +111,14 @@
       "operator": "Shelly",
       "horse": "Eldorado",
       "owner": "Lara Roberts",
+      "product": "Treadmill"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:00",
+      "operator": "Michael",
+      "horse": "Quin",
+      "owner": "Sarah Osborne",
       "product": "Treadmill"
     },
     {
