@@ -1,6 +1,6 @@
 {
   "therapist": "Michael",
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "appointments": [
     {
       "date": "2027-01-02",
@@ -30,7 +30,7 @@
       "date": "2027-01-05",
       "time": "17:00",
       "horse": "Asbo",
-      "owner": "Charlotte Fortrester",
+      "owner": "Charlotte Forrester",
       "product": "Treadmill",
       "sessionType": "4 of 6"
     },
@@ -46,7 +46,7 @@
       "date": "2027-01-19",
       "time": "17:00",
       "horse": "Asbo",
-      "owner": "Charlotte Fortrester",
+      "owner": "Charlotte Forrester",
       "product": "Treadmill",
       "sessionType": "5 of 6"
     },
@@ -70,7 +70,7 @@
       "date": "2027-02-02",
       "time": "17:00",
       "horse": "Asbo",
-      "owner": "Charlotte Fortrester",
+      "owner": "Charlotte Forrester",
       "product": "Treadmill",
       "sessionType": "6 of 6"
     },
