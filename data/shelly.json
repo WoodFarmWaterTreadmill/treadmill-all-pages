@@ -1,119 +1,7 @@
 {
   "therapist": "Shelly",
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "appointments": [
-    {
-      "date": "2026-12-30",
-      "time": "09:30",
-      "horse": "Possum",
-      "owner": "Lucy Simson",
-      "product": "Treadmill",
-      "sessionType": "8 of 10"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "horse": "Misty",
-      "owner": "Tania",
-      "product": "Treadmill",
-      "sessionType": "7 of 10"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:30",
-      "horse": "Freddie",
-      "owner": "Meg Robson",
-      "product": "Treadmill",
-      "sessionType": "4 of 10"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "11:00",
-      "horse": "Hero",
-      "owner": "Cheryl Bezants",
-      "product": "Treadmill",
-      "sessionType": "4 of 10"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "11:30",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
-      "product": "Treadmill",
-      "sessionType": "9 of 10"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "12:00",
-      "horse": "Skye",
-      "owner": "Katie Silk",
-      "product": "Treadmill",
-      "sessionType": "n/a"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "12:30",
-      "horse": "Tucker",
-      "owner": "Pen Harrison",
-      "product": "Treadmill",
-      "sessionType": "1 of 10"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "09:30",
-      "horse": "Amira",
-      "owner": "Zoe Kerboul",
-      "product": "Treadmill",
-      "sessionType": "1 of 1"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "10:00",
-      "horse": "Trump",
-      "owner": "Cheryl Noble",
-      "product": "Treadmill",
-      "sessionType": "5 of 10"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "10:30",
-      "horse": "Attie",
-      "owner": "Rachel Healey Harris",
-      "product": "Treadmill",
-      "sessionType": "Trial £25"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "11:00",
-      "horse": "Pepper",
-      "owner": "Rachel Healey Harris",
-      "product": "Treadmill",
-      "sessionType": "Trial £25"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "11:30",
-      "horse": "König",
-      "owner": "Liz Diegutis",
-      "product": "Treadmill",
-      "sessionType": "3 of 10"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "12:00",
-      "horse": "Freddie",
-      "owner": "Maria Lavery",
-      "product": "Treadmill",
-      "sessionType": "1 of 10"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "12:30",
-      "horse": "Eldorado",
-      "owner": "Lara Roberts",
-      "product": "Treadmill",
-      "sessionType": "10 of 10"
-    },
     {
       "date": "2027-01-06",
       "time": "09:30",
@@ -221,10 +109,10 @@
     {
       "date": "2027-01-07",
       "time": "14:00",
-      "horse": "Rosa",
-      "owner": "Charlotte Rosenblatt",
-      "product": "",
-      "sessionType": ""
+      "horse": "Squeaky",
+      "owner": "Cath Van Randwyck",
+      "product": "Treadmill",
+      "sessionType": "7 of 10"
     },
     {
       "date": "2027-01-07",
@@ -325,10 +213,10 @@
     {
       "date": "2027-01-14",
       "time": "14:00",
-      "horse": "Rosa",
-      "owner": "Charlotte Rosenblatt",
-      "product": "",
-      "sessionType": ""
+      "horse": "Squeaky",
+      "owner": "Cath Van Randwyck",
+      "product": "Treadmill",
+      "sessionType": "8 of 10"
     },
     {
       "date": "2027-01-14",
@@ -421,10 +309,10 @@
     {
       "date": "2027-01-21",
       "time": "14:00",
-      "horse": "Rosa",
-      "owner": "Charlotte Rosenblatt",
-      "product": "",
-      "sessionType": ""
+      "horse": "Squeaky",
+      "owner": "Cath Van Randwyck",
+      "product": "Treadmill",
+      "sessionType": "9 of 10"
     },
     {
       "date": "2027-01-21",
@@ -501,10 +389,10 @@
     {
       "date": "2027-01-28",
       "time": "14:00",
-      "horse": "Rosa",
-      "owner": "Charlotte Rosenblatt",
-      "product": "",
-      "sessionType": ""
+      "horse": "Squeaky",
+      "owner": "Cath Van Randwyck",
+      "product": "Treadmill",
+      "sessionType": "10 of 10"
     },
     {
       "date": "2027-01-28",
